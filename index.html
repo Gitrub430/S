@@ -11,7 +11,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     body { font-family: 'Inter', sans-serif; }
-    /* Estilos para el comparador Antes / Después */
     .comparison-container {
       position: relative;
       width: 100%;
@@ -85,4 +84,427 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-2 gap-12 items-center">
       <div>
         <div class="inline-flex items-center gap-2 bg-blue-500/15 border border-blue-400/30 text-blue-200 text-xs font-semibold px-3 py-1.5 rounded-full mb-6">
-          <span class="
+          <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+          Sección Privacidad Residencial · Gestión en 72h
+        </div>
+        <h1 class="text-3xl sm:text-5xl font-extrabold leading-tight tracking-tight mb-5">
+          Oculta la fachada de tu vivienda en Google Street View de forma permanente.
+        </h1>
+        <p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-8">
+          Protege la intimidad de tu familia y evita que desconocidos analicen tus accesos, cerraduras, cámaras o vehículos desde cualquier móvil. Tramitación integral en mapas públicos con certificado de ejecución.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="#planes" class="bg-blue-600 hover:bg-blue-500 text-white font-semibold px-6 py-3.5 rounded-xl text-center transition shadow-lg shadow-blue-900/40">
+            Solicitar blindaje — 59 €
+          </a>
+          <a href="#como-funciona" class="bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold px-6 py-3.5 rounded-xl text-center border border-slate-700 transition">
+            Ver cómo funciona
+          </a>
+        </div>
+        <div class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-slate-400">
+          <span>✓ Google Street View, Apple Maps y Bing</span>
+          <span>✓ Informe PDF Antes / Después</span>
+          <span>✓ Política Cero Rastro (30 días)</span>
+        </div>
+      </div>
+
+      <!-- Comparador Interactivo Antes / Después -->
+      <div>
+        <div class="comparison-container aspect-[4/3] bg-slate-800 shadow-2xl ring-1 ring-white/10" id="comparator">
+          <img
+            src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1000&q=80"
+            alt="Fachada visible en mapas públicos"
+            class="w-full h-full object-cover"
+          />
+          <span class="absolute top-4 right-4 bg-red-600/90 text-white text-xs font-bold px-3 py-1 rounded-md z-10">
+            ANTES (Expuesta)
+          </span>
+
+          <div class="comparison-after" id="afterLayer">
+            <img
+              src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1000&q=80"
+              alt="Fachada difuminada y protegida"
+              class="h-full max-w-none object-cover"
+              id="afterImg"
+              style="filter: blur(14px); transform: scale(1.05);"
+            />
+            <span class="absolute top-4 left-4 bg-emerald-600/95 text-white text-xs font-bold px-3 py-1 rounded-md z-10">
+              DESPUÉS (Protegida)
+            </span>
+          </div>
+
+          <div class="slider-handle" id="sliderHandle">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 9l-3 3 3 3m8-6l3 3-3 3" />
+            </svg>
+          </div>
+
+          <input type="range" min="0" max="100" value="50" class="comparison-slider" id="sliderInput" aria-label="Comparar antes y después" />
+        </div>
+        <p class="text-center text-xs text-slate-400 mt-3">
+          Desliza la barra central para ver el efecto del blindaje visual en mapas públicos.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- El Problema -->
+  <section id="problema" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-2xl mb-12">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">
+          Tu casa no debería ser un escaparate público las 24 horas
+        </h2>
+        <p class="text-slate-600">
+          Los mapas a pie de calle muestran detalles críticos de tu vivienda en alta resolución sin que nadie tenga que pasar por tu puerta.
+        </p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="w-11 h-11 rounded-xl bg-slate-900 text-white flex items-center justify-center font-bold mb-4">01</div>
+          <h3 class="font-bold text-slate-900 text-lg mb-2">Prevención de robos y okupación</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Reduce la exposición de puntos vulnerables: altura de vallas, ubicación de cámaras, tipo de cerraduras, ventanas accesibles y horarios habituales.
+          </p>
+        </div>
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="w-11 h-11 rounded-xl bg-slate-900 text-white flex items-center justify-center font-bold mb-4">02</div>
+          <h3 class="font-bold text-slate-900 text-lg mb-2">Privacidad familiar real</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Evita que cualquiera vincule tu dirección con tus vehículos, rutinas diarias, reformas recientes o detalles del interior visibles desde la calle.
+          </p>
+        </div>
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="w-11 h-11 rounded-xl bg-slate-900 text-white flex items-center justify-center font-bold mb-4">03</div>
+          <h3 class="font-bold text-slate-900 text-lg mb-2">Cobertura multiplataforma</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            No nos quedamos solo en Google Street View. Gestionamos también la solicitud en Apple Maps (Look Around) y Bing Maps (Streetside).
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cómo Funciona -->
+  <section id="como-funciona" class="py-20 bg-slate-50 border-y border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">
+          Un proceso técnico, rápido y sin burocracia
+        </h2>
+        <p class="text-slate-600">Nos encargamos de todo el trámite y del seguimiento hasta entregarte las pruebas.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white p-7 rounded-2xl border border-slate-200 shadow-sm">
+          <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Paso 1 · 2 minutos</span>
+          <h3 class="font-bold text-slate-900 text-lg mt-2 mb-2">Indicas tu dirección</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Rellenas el formulario seguro con la dirección exacta y el alcance que deseas ocultar (fachada, garaje, vehículos) y confirmas la autorización.
+          </p>
+        </div>
+        <div class="bg-white p-7 rounded-2xl border border-slate-200 shadow-sm">
+          <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Paso 2 · En 72 horas</span>
+          <h3 class="font-bold text-slate-900 text-lg mt-2 mb-2">Tramitamos el blindaje</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Auditamos cada ángulo de tu vivienda en los principales mapas, documentamos el estado inicial y ejecutamos las solicitudes oficiales de remoción.
+          </p>
+        </div>
+        <div class="bg-white p-7 rounded-2xl border border-slate-200 shadow-sm">
+          <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Paso 3 · Entrega</span>
+          <h3 class="font-bold text-slate-900 text-lg mt-2 mb-2">Recibes tu Certificado PDF</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Te enviamos un informe profesional con capturas fechadas (Antes / Después) y los justificantes de solicitud. A los 30 días destruimos tus datos.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Planes y Precios -->
+  <section id="planes" class="py-20 bg-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">
+          Tarifas cerradas, sin suscripciones ocultas
+        </h2>
+        <p class="text-slate-600">Elige el nivel de protección y paga al instante con Tarjeta, Google Pay o Bizum.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8 items-stretch">
+        <!-- Plan 1 con Tarjeta / Google Pay + Bizum -->
+        <div class="rounded-2xl border-2 border-blue-600 bg-white p-8 shadow-lg relative flex flex-col justify-between">
+          <div>
+            <span class="inline-block bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full mb-4">
+              Más solicitado
+            </span>
+            <h3 class="text-xl font-extrabold text-slate-900">Blindaje Visual de Mapas</h3>
+            <p class="text-sm text-slate-600 mt-1">Ideal para chalets, viviendas unifamiliares y fincas.</p>
+            <div class="mt-6 mb-6 flex items-baseline gap-2">
+              <span class="text-4xl font-extrabold text-slate-900">59 €</span>
+              <span class="text-sm text-slate-500">pago único (IVA incl.)</span>
+            </div>
+            <ul class="space-y-3 text-sm text-slate-700 mb-8">
+              <li class="flex gap-2.5"><span class="text-emerald-600 font-bold">✓</span> Difuminado permanente en Google Street View (todos los ángulos)</li>
+              <li class="flex gap-2.5"><span class="text-emerald-600 font-bold">✓</span> Solicitud en Apple Maps (Look Around) y Bing Streetside</li>
+              <li class="flex gap-2.5"><span class="text-emerald-600 font-bold">✓</span> Informe Certificado en PDF (Antes y Después)</li>
+              <li class="flex gap-2.5"><span class="text-emerald-600 font-bold">✓</span> Política "Cero Rastro": borrado total de datos a los 30 días</li>
+            </ul>
+          </div>
+
+          <!-- Opciones de pago integradas -->
+          <div class="space-y-3">
+            <!-- Opción 1: Tarjeta + Google Pay -->
+            <button
+              type="button"
+              data-tally-open="NqWL40"
+              data-tally-layout="modal"
+              data-tally-width="500"
+              data-tally-emoji-text="🛡️"
+              data-tally-emoji-animation="none"
+              class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3.5 px-4 rounded-xl transition cursor-pointer flex items-center justify-center gap-2.5 shadow-sm">
+              <span>Pagar con Tarjeta o Google Pay</span>
+              <span class="text-[11px] font-bold bg-white text-slate-900 px-2 py-0.5 rounded">G Pay</span>
+            </button>
+
+            <!-- Opción 2: Bizum -->
+            <a
+              href="https://buy.stripe.com/eVq7sKgVz1dn7QqgSV1ZS00"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full bg-slate-900 hover:bg-slate-800 text-white font-semibold py-3.5 px-4 rounded-xl transition flex items-center justify-center gap-2.5 border border-slate-700">
+              <span>Pagar con Bizum</span>
+              <span class="text-[11px] font-bold bg-teal-400 text-slate-950 px-2 py-0.5 rounded">bizum</span>
+            </a>
+            <p class="text-[11px] text-center text-slate-400 pt-1">
+              Pago cifrado SSL · Confirmación inmediata
+            </p>
+          </div>
+        </div>
+
+        <!-- Plan 2 -->
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-8 flex flex-col justify-between">
+          <div>
+            <span class="inline-block bg-slate-200 text-slate-800 text-xs font-bold px-3 py-1 rounded-full mb-4">
+              Protección Integral
+            </span>
+            <h3 class="text-xl font-extrabold text-slate-900">Limpieza de Huella Residencial</h3>
+            <p class="text-sm text-slate-600 mt-1">Para compradores recientes o perfiles que exigen máxima discreción.</p>
+            <div class="mt-6 mb-6 flex items-baseline gap-2">
+              <span class="text-4xl font-extrabold text-slate-900">199 €</span>
+              <span class="text-sm text-slate-500">pago único (IVA incl.)</span>
+            </div>
+            <ul class="space-y-3 text-sm text-slate-700 mb-8">
+              <li class="flex gap-2.5"><span class="text-emerald-600 font-bold">✓</span> <strong>Todo lo incluido en Blindaje Visual de Mapas</strong></li>
+              <li class="flex gap-2.5"><span class="text-emerald-600 font-bold">✓</span> Solicitud de retirada de fotos antiguas en portales inmobiliarios (Idealista, Fotocasa, etc.)</li>
+              <li class="flex gap-2.5"><span class="text-emerald-600 font-bold">✓</span> Auditoría de datos públicos vinculados a tu dirección</li>
+              <li class="flex gap-2.5"><span class="text-emerald-600 font-bold">✓</span> Seguimiento prioritario durante 60 días</li>
+            </ul>
+          </div>
+          <button
+            type="button"
+            data-tally-open="NqWL40"
+            data-tally-layout="modal"
+            data-tally-width="500"
+            data-tally-emoji-text="🛡️"
+            data-tally-emoji-animation="none"
+            class="block w-full bg-slate-900 hover:bg-slate-800 text-white font-semibold text-center py-3.5 rounded-xl transition cursor-pointer">
+            Solicitar Limpieza Integral
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nuestros Clientes Nos Recomiendan -->
+  <section id="testimonios" class="py-20 bg-slate-900 text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-blue-400 text-xs font-bold uppercase tracking-widest">Referencias verificadas</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight mt-2 mb-3">
+          Nuestros clientes nos recomiendan
+        </h2>
+        <p class="text-slate-300 text-sm sm:text-base">
+          Propietarios y familias que ya han blindado la privacidad de su hogar destacan lo práctico, rápido y necesario que resulta este servicio hoy en día.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <article class="bg-slate-800/80 border border-slate-700 rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-1 text-amber-400 text-sm mb-4" aria-label="5 de 5 estrellas">
+              ★★★★★
+            </div>
+            <p class="text-slate-200 text-sm leading-relaxed mb-6">
+              "Un servicio <strong>sumamente práctico y necesario</strong>. No éramos conscientes de que en Street View se veía perfectamente la cerradura del garaje y hasta los coches dentro de la parcela. En menos de tres días lo tramitaron todo y nos enviaron el informe PDF con las pruebas. Total tranquilidad."
+            </p>
+          </div>
+          <div class="border-t border-slate-700 pt-4 flex items-center justify-between">
+            <div>
+              <p class="font-bold text-sm text-white">Carlos M. G.</p>
+              <p class="text-xs text-slate-400">Propietario de chalet · Bizkaia</p>
+            </div>
+            <span class="text-[11px] font-semibold bg-emerald-500/15 text-emerald-300 px-2.5 py-1 rounded-md">Verificado</span>
+          </div>
+        </article>
+
+        <article class="bg-slate-800/80 border border-slate-700 rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-1 text-amber-400 text-sm mb-4" aria-label="5 de 5 estrellas">
+              ★★★★★
+            </div>
+            <p class="text-slate-200 text-sm leading-relaxed mb-6">
+              "Acabábamos de comprar nuestra casa y seguían apareciendo fotos del interior y de los accesos en Internet. Contratar la limpieza integral fue <strong>lo más útil y acertado</strong> que pudimos hacer antes de mudarnos. Muy serios, claros con los plazos y sin hacernos perder el tiempo."
+            </p>
+          </div>
+          <div class="border-t border-slate-700 pt-4 flex items-center justify-between">
+            <div>
+              <p class="font-bold text-sm text-white">Elena R. V.</p>
+              <p class="text-xs text-slate-400">Familia residente · Madrid</p>
+            </div>
+            <span class="text-[11px] font-semibold bg-emerald-500/15 text-emerald-300 px-2.5 py-1 rounded-md">Verificado</span>
+          </div>
+        </article>
+
+        <article class="bg-slate-800/80 border border-slate-700 rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-1 text-amber-400 text-sm mb-4" aria-label="5 de 5 estrellas">
+              ★★★★★
+            </div>
+            <p class="text-slate-200 text-sm leading-relaxed mb-6">
+              "Por mi trabajo necesito mantener mi domicilio fuera del alcance público. Es un servicio <strong>muy bueno e importante</strong> que casi nadie sabe que existe. Que además cubran Apple Maps y destruyan tus datos a los 30 días demuestra un nivel de profesionalidad impecable."
+            </p>
+          </div>
+          <div class="border-t border-slate-700 pt-4 flex items-center justify-between">
+            <div>
+              <p class="font-bold text-sm text-white">Javier A. S.</p>
+              <p class="text-xs text-slate-400">Abogado · Álava</p>
+            </div>
+            <span class="text-[11px] font-semibold bg-emerald-500/15 text-emerald-300 px-2.5 py-1 rounded-md">Verificado</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Garantía Cero Rastro + FAQ -->
+  <section id="faq" class="py-20 bg-slate-50">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 mb-14 flex flex-col sm:flex-row gap-5 items-start sm:items-center justify-between shadow-sm">
+        <div>
+          <h3 class="font-extrabold text-slate-900 text-lg mb-1">Compromiso "Cero Rastro"</h3>
+          <p class="text-sm text-slate-600">
+            30 días después de entregarte tu Informe de Blindaje, eliminamos de forma irreversible las capturas y datos de tu vivienda de nuestros sistemas.
+          </p>
+        </div>
+        <span class="shrink-0 bg-slate-900 text-white text-xs font-bold px-4 py-2 rounded-lg">
+          RGPD · Privacidad Total
+        </span>
+      </div>
+
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight mb-8 text-center">
+        Preguntas frecuentes
+      </h2>
+
+      <div class="space-y-4">
+        <details class="group bg-white border border-slate-200 rounded-xl p-5" open>
+          <summary class="font-bold text-slate-900 cursor-pointer list-none flex justify-between items-center">
+            ¿El difuminado en Google Street View es reversible?
+            <span class="text-slate-400 group-open:rotate-180 transition">▼</span>
+          </summary>
+          <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+            <strong>No, es permanente e irreversible.</strong> Una vez Google aplica el desenfoque sobre una fachada, no puede deshacerse en el futuro. Por eso te pedimos confirmación expresa antes de iniciar el trámite.
+          </p>
+        </details>
+
+        <details class="group bg-white border border-slate-200 rounded-xl p-5">
+          <summary class="font-bold text-slate-900 cursor-pointer list-none flex justify-between items-center">
+            ¿Cuánto tiempo tarda en verse aplicada la remoción?
+            <span class="text-slate-400 group-open:rotate-180 transition">▼</span>
+          </summary>
+          <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+            Nosotros tramitamos todas las solicitudes en un máximo de 72 horas laborables. Google suele aplicar el difuminado entre 24 horas y 7 días después de la solicitud; Apple Maps y Bing pueden tardar un poco más, pero te entregamos los justificantes de cada plataforma.
+          </p>
+        </details>
+
+        <details class="group bg-white border border-slate-200 rounded-xl p-5">
+          <summary class="font-bold text-slate-900 cursor-pointer list-none flex justify-between items-center">
+            ¿Tengo que enviar escrituras de la vivienda?
+            <span class="text-slate-400 group-open:rotate-180 transition">▼</span>
+          </summary>
+          <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+            Para el <strong>Blindaje Visual de Mapas</strong> no es necesario enviar escrituras; basta con tu autorización simple en el formulario. Solo para retiradas legales en portales inmobiliarios bajo RGPD puede requerirse una acreditación básica de titularidad.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Final -->
+  <section id="contacto" class="py-16 bg-blue-700 text-white text-center">
+    <div class="max-w-xl mx-auto px-4 sm:px-6">
+      <h2 class="text-2xl sm:text-3xl font-extrabold mb-3">
+        Protege hoy la privacidad de tu hogar
+      </h2>
+      <p class="text-blue-100 mb-8 text-sm sm:text-base">
+        Elige tu método de pago preferido para iniciar tu expediente en 2 minutos.
+      </p>
+      <div class="flex flex-col gap-3">
+        <button
+          type="button"
+          data-tally-open="NqWL40"
+          data-tally-layout="modal"
+          data-tally-width="500"
+          data-tally-emoji-text="🛡️"
+          data-tally-emoji-animation="none"
+          class="w-full bg-white text-slate-900 hover:bg-slate-100 font-bold px-6 py-4 rounded-xl shadow-lg transition cursor-pointer flex items-center justify-center gap-2.5">
+          <span>Pagar con Tarjeta o Google Pay — 59 €</span>
+          <span class="text-[11px] font-bold bg-slate-900 text-white px-2 py-0.5 rounded">G Pay</span>
+        </button>
+
+        <a
+          href="https://buy.stripe.com/eVq7sKgVz1dn7QqgSV1ZS00"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full bg-slate-950 hover:bg-slate-900 text-white font-bold px-6 py-4 rounded-xl shadow-lg transition flex items-center justify-center gap-2.5 border border-blue-400/30">
+          <span>Pagar con Bizum — 59 €</span>
+          <span class="text-[11px] font-bold bg-teal-400 text-slate-950 px-2 py-0.5 rounded">bizum</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-400 py-10 text-xs">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <p>© 2026 Escudo Residencial · Agencia Digital de Privacidad. Todos los derechos reservados.</p>
+      <div class="flex gap-5">
+        <a href="#" class="hover:text-white transition">Aviso Legal</a>
+        <a href="#" class="hover:text-white transition">Política de Privacidad</a>
+        <a href="#" class="hover:text-white transition">Política Cero Rastro</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script del comparador Antes / Después -->
+  <script>
+    const slider = document.getElementById('sliderInput');
+    const afterLayer = document.getElementById('afterLayer');
+    const afterImg = document.getElementById('afterImg');
+    const handle = document.getElementById('sliderHandle');
+    const comparator = document.getElementById('comparator');
+
+    function syncWidth() {
+      afterImg.style.width = comparator.offsetWidth + 'px';
+    }
+
+    slider.addEventListener('input', (e) => {
+      const val = e.target.value;
+      afterLayer.style.width = val + '%';
+      handle.style.left = val + '%';
+    });
+
+    window.addEventListener('resize', syncWidth);
+    syncWidth();
+  </script>
+</body>
+</html>
