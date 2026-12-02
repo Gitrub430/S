@@ -3,26 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ESCUDO RESIDENCIAL — Gabinete de Privacidad Patrimonial y Cartográfica</title>
+  <title>Escudo Residencial | Privacidad Cartográfica y Protección del Hogar</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   <script>
     tailwind.config = {
       theme: {
         extend: {
           fontFamily: {
-            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            display: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            sans: ['"Inter"', 'system-ui', 'sans-serif'],
             mono: ['"JetBrains Mono"', 'monospace'],
-          },
-          colors: {
-            obsidian: '#09090B',
-            charcoal: '#121215',
-            alabaster: '#F7F6F2',
-            champagne: '#C5A47E',
-            champagneLight: '#DFC7A7',
           }
         }
       }
@@ -30,17 +23,14 @@
   </script>
   <style>
     body {
+      font-family: 'Inter', sans-serif;
+      color: #0F172A;
+      background-color: #FFFFFF;
+    }
+    h1, h2, h3, .font-display {
       font-family: 'Plus Jakarta Sans', sans-serif;
-      background-color: #09090B;
-      color: #F4F4F5;
     }
-    .hairline-dark {
-      border-color: rgba(255, 255, 255, 0.09);
-    }
-    .hairline-light {
-      border-color: rgba(9, 9, 11, 0.12);
-    }
-    /* Comparador Cartográfico Antes / Después */
+    /* Comparador Antes / Después */
     .comparison-container {
       position: relative;
       width: 100%;
@@ -54,7 +44,8 @@
       width: 50%;
       height: 100%;
       overflow: hidden;
-      border-right: 1px solid #C5A47E;
+      border-right: 2px solid #FFFFFF;
+      box-shadow: 2px 0 16px rgba(15, 23, 42, 0.25);
     }
     .comparison-slider {
       position: absolute;
@@ -70,764 +61,714 @@
       top: 50%;
       left: 50%;
       transform: translate(-50%, -50%);
-      width: 40px;
-      height: 40px;
-      background: #09090B;
-      color: #C5A47E;
-      border: 1px solid #C5A47E;
+      width: 42px;
+      height: 42px;
+      background: #FFFFFF;
+      color: #0F172A;
+      border: 2px solid #2563EB;
       border-radius: 9999px;
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.65);
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.22);
       pointer-events: none;
       z-index: 15;
     }
-    /* Scrollbar discreto para el directorio */
-    .directory-scroll::-webkit-scrollbar {
-      width: 6px;
-    }
-    .directory-scroll::-webkit-scrollbar-track {
-      background: #121215;
-    }
-    .directory-scroll::-webkit-scrollbar-thumb {
-      background: #27272A;
-    }
   </style>
 </head>
-<body class="antialiased selection:bg-champagne selection:text-obsidian">
+<body class="antialiased selection:bg-blue-600 selection:text-white">
 
-  <!-- Barra Institucional Superior -->
-  <div class="bg-charcoal border-b hairline-dark text-[11px] font-mono tracking-wider text-zinc-400">
-    <div class="max-w-7xl mx-auto px-6 h-9 flex items-center justify-between">
-      <div class="flex items-center gap-3">
-        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-        <span>JURISDICCIÓN: ESPAÑA · CUMPLIMIENTO RGPD (UE) 2016/679</span>
+  <!-- Barra de confianza superior -->
+  <div class="bg-slate-900 text-slate-300 text-xs border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-9 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+        <span>Servicio operativo en toda España · Cumplimiento RGPD (UE) 2016/679</span>
       </div>
-      <div class="hidden sm:flex items-center gap-6">
-        <span>PROTOCOLO CERO RASTRO (30 DÍAS)</span>
-        <span class="text-champagne">SLA DE EJECUCIÓN: &lt; 72H</span>
+      <div class="hidden sm:flex items-center gap-5 font-mono text-[11px] text-slate-400">
+        <span>TRAMITACIÓN &lt; 72H</span>
+        <span>·</span>
+        <span class="text-white">BORRADO DE DATOS EN 30 DÍAS</span>
       </div>
     </div>
   </div>
 
-  <!-- Navegación Principal -->
-  <header class="sticky top-0 z-40 bg-obsidian/90 backdrop-blur-md border-b hairline-dark">
-    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-3.5 group">
-        <div class="w-9 h-9 border border-champagne/60 flex items-center justify-center font-serif text-lg font-semibold text-champagne tracking-widest group-hover:bg-champagne group-hover:text-obsidian transition">
-          ER
+  <!-- Header Principal -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-18 py-3.5 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-blue-600 text-white flex items-center justify-center shadow-sm shadow-blue-600/20">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+          </svg>
         </div>
         <div>
-          <span class="block text-sm font-semibold tracking-[0.22em] text-white uppercase">Escudo Residencial</span>
-          <span class="block text-[10px] font-mono tracking-[0.16em] text-zinc-400 uppercase">Privacidad Patrimonial &amp; Cartográfica</span>
+          <span class="font-display font-extrabold text-slate-900 text-lg tracking-tight block leading-none">Escudo<span class="text-blue-600">Residencial</span></span>
+          <span class="text-[11px] text-slate-500 font-medium">Privacidad Cartográfica</span>
         </div>
       </a>
 
-      <nav class="hidden lg:flex items-center gap-9 text-xs font-medium tracking-[0.14em] uppercase text-zinc-400">
-        <a href="#exposicion" class="hover:text-white transition">Exposición</a>
-        <a href="#protocolo" class="hover:text-white transition">Protocolo</a>
-        <a href="#honorarios" class="hover:text-white transition">Honorarios</a>
-        <a href="#expedientes" class="hover:text-white transition">Expedientes</a>
-        <a href="#garantias" class="hover:text-white transition">Marco Legal</a>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+        <a href="#como-funciona" class="hover:text-slate-900 transition">Cómo funciona</a>
+        <a href="#cobertura" class="hover:text-slate-900 transition">Qué protegemos</a>
+        <a href="#tarifas" class="hover:text-slate-900 transition">Tarifas</a>
+        <a href="#faq" class="hover:text-slate-900 transition">Preguntas frecuentes</a>
       </nav>
 
-      <a href="#solicitud" class="border border-champagne text-champagne hover:bg-champagne hover:text-obsidian text-xs font-semibold tracking-[0.14em] uppercase px-5 py-3 transition">
-        Iniciar Expediente
-      </a>
+      <div class="flex items-center gap-3">
+        <a href="#solicitud" class="bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold px-4 py-2.5 rounded-xl transition shadow-sm">
+          Proteger mi vivienda
+        </a>
+      </div>
     </div>
   </header>
 
-  <!-- Hero Arquitectónico -->
-  <section class="bg-obsidian pt-16 pb-24 lg:pt-24 lg:pb-32 border-b hairline-dark">
-    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-      <div class="lg:col-span-6">
-        <p class="font-mono text-xs tracking-[0.2em] uppercase text-champagne mb-5">
-          División de Protección de Activos Inmobiliarios
-        </p>
-        <h1 class="font-serif text-4xl sm:text-6xl font-medium leading-[1.08] text-white mb-7">
-          Supresión permanente de su vivienda en entornos cartográficos públicos.
-        </h1>
-        <p class="text-zinc-400 text-base sm:text-lg font-light leading-relaxed mb-10 max-w-xl">
-          Eliminamos la visibilidad de su fachada, accesos, perímetros y vehículos en Google Street View, Apple Look Around y portales inmobiliarios mediante tramitación técnica certificada y destrucción verificable de datos.
-        </p>
+  <!-- Hero Section (Estilo Optery / Kanary / Incogni) -->
+  <section class="relative overflow-hidden bg-gradient-to-b from-slate-50 via-white to-white pt-12 pb-20 lg:pt-20 lg:pb-28 border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12 lg:gap-14 items-center">
 
-        <div class="flex flex-col sm:flex-row gap-4">
-          <a href="#solicitud" class="bg-champagne hover:bg-champagneLight text-obsidian text-xs font-semibold tracking-[0.16em] uppercase px-7 py-4 text-center transition">
-            Verificar Dirección y Solicitar
-          </a>
-          <a href="#protocolo" class="border hairline-dark hover:border-zinc-500 text-zinc-300 text-xs font-semibold tracking-[0.16em] uppercase px-7 py-4 text-center transition">
-            Conocer el Protocolo
-          </a>
+      <!-- Columna Izquierda: Propuesta de Valor + Buscador Rápido -->
+      <div class="lg:col-span-6">
+        <div class="inline-flex items-center gap-2 bg-blue-50 border border-blue-200/80 text-blue-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-6">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor">
+            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z" clip-rule="evenodd" />
+          </svg>
+          Remoción oficial en Google Street View, Apple Maps y Bing
         </div>
 
-        <div class="mt-12 pt-8 border-t hairline-dark grid grid-cols-3 gap-6 font-mono">
-          <div>
-            <span class="block text-xl sm:text-2xl text-white font-medium">72h</span>
-            <span class="text-[11px] text-zinc-500 uppercase tracking-wider">Tramitación oficial</span>
+        <h1 class="text-4xl sm:text-5xl lg:text-[52px] font-extrabold text-slate-900 tracking-tight leading-[1.1] mb-5">
+          Retira la fachada de tu casa de los mapas públicos.
+        </h1>
+
+        <p class="text-slate-600 text-base sm:text-lg leading-relaxed mb-8 max-w-xl">
+          Evita que cualquiera inspeccione los accesos, cerraduras, cámaras o vehículos de tu vivienda desde el móvil. Tramitación técnica en 72 horas con informe certificado Antes y Después.
+        </p>
+
+        <!-- Barra de comprobación rápida de dirección -->
+        <div class="bg-white p-2 rounded-2xl border border-slate-300 shadow-lg shadow-slate-200/60 max-w-xl mb-6">
+          <div class="flex flex-col sm:flex-row gap-2">
+            <div class="relative flex-1 flex items-center">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-slate-400 ml-3 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+              </svg>
+              <input
+                type="text"
+                id="heroAddressInput"
+                placeholder="Introduce tu calle y número..."
+                class="w-full px-3 py-3 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none bg-transparent"
+              />
+            </div>
+            <button
+              type="button"
+              onclick="transferHeroSearch()"
+              class="bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm px-6 py-3.5 rounded-xl transition shrink-0 cursor-pointer shadow-sm">
+              Comprobar exposición
+            </button>
           </div>
-          <div>
-            <span class="block text-xl sm:text-2xl text-white font-medium">3+</span>
-            <span class="text-[11px] text-zinc-500 uppercase tracking-wider">Motores cartográficos</span>
-          </div>
-          <div>
-            <span class="block text-xl sm:text-2xl text-champagne font-medium">30 días</span>
-            <span class="text-[11px] text-zinc-500 uppercase tracking-wider">Purga Cero Rastro</span>
-          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-medium text-slate-500">
+          <span class="flex items-center gap-1.5">
+            <span class="text-emerald-600 font-bold">✓</span> Pago único 59 € (sin suscripción)
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="text-emerald-600 font-bold">✓</span> Informe PDF con pruebas
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="text-emerald-600 font-bold">✓</span> Borrado de tus datos a los 30 días
+          </span>
         </div>
       </div>
 
-      <!-- Visor Cartográfico Comparativo -->
+      <!-- Columna Derecha: Tarjeta Interactiva Antes / Después -->
       <div class="lg:col-span-6">
-        <div class="bg-charcoal border hairline-dark p-3">
-          <div class="flex items-center justify-between px-2 pb-2.5 text-[11px] font-mono text-zinc-400">
-            <span>VISOR DE AUDITORÍA · SIMULACIÓN DE MÁSCARA GAUSSIANA</span>
-            <span class="text-champagne">WGS84 // PANORAMA</span>
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-2xl shadow-slate-200/80 overflow-hidden">
+          <!-- Barra superior tipo navegador/auditoría -->
+          <div class="bg-slate-900 px-4 py-3 flex items-center justify-between text-xs">
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-rose-500"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+              <span class="ml-2 font-mono text-[11px] text-slate-400">streetview-audit // vista-publica</span>
+            </div>
+            <span class="font-mono text-[11px] text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-2 py-0.5 rounded">
+              Protección Activa
+            </span>
           </div>
 
-          <div class="comparison-container aspect-[4/3] bg-zinc-900" id="comparator">
+          <div class="comparison-container aspect-[4/3] bg-slate-100" id="comparator">
             <!-- Imagen Base (ANTES) -->
             <img
               src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=85"
-              alt="Inmueble expuesto en cartografía pública"
+              alt="Fachada visible en Google Street View"
               class="w-full h-full object-cover"
             />
-            <span class="absolute top-3.5 right-3.5 bg-obsidian/85 backdrop-blur border hairline-dark text-zinc-300 font-mono text-[10px] tracking-widest uppercase px-3 py-1.5 z-10">
-              Estado 01 · Expuesto
+            <span class="absolute top-3.5 right-3.5 bg-slate-900/85 backdrop-blur text-white text-xs font-semibold px-3 py-1.5 rounded-lg z-10 shadow">
+              Antes · Visible al público
             </span>
 
             <!-- Imagen Superpuesta (DESPUÉS) -->
             <div class="comparison-after" id="afterLayer">
               <img
                 src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=85"
-                alt="Inmueble protegido mediante difuminado permanente"
+                alt="Fachada difuminada permanentemente"
                 class="h-full max-w-none object-cover"
                 id="afterImg"
-                style="filter: blur(18px) contrast(0.95); transform: scale(1.06);"
+                style="filter: blur(18px); transform: scale(1.06);"
               />
-              <span class="absolute top-3.5 left-3.5 bg-obsidian/90 backdrop-blur border border-champagne/50 text-champagne font-mono text-[10px] tracking-widest uppercase px-3 py-1.5 z-10">
-                Estado 02 · Suprimido
+              <span class="absolute top-3.5 left-3.5 bg-emerald-600 text-white text-xs font-semibold px-3 py-1.5 rounded-lg z-10 shadow">
+                Después · Difuminado permanente
               </span>
             </div>
 
             <!-- Tirador -->
             <div class="slider-handle" id="sliderHandle">
-              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M8 9l-3 3 3 3m8-6l3 3-3 3" />
               </svg>
             </div>
 
-            <input type="range" min="0" max="100" value="50" class="comparison-slider" id="sliderInput" aria-label="Deslizar comparador cartográfico" />
+            <input type="range" min="0" max="100" value="50" class="comparison-slider" id="sliderInput" aria-label="Comparar antes y después" />
           </div>
 
-          <div class="flex items-center justify-between px-2 pt-2.5 text-[11px] font-mono text-zinc-500">
-            <span>DESLICE EL EJE CENTRAL PARA INSPECCIONAR</span>
-            <span>IRREVERSIBLE</span>
+          <!-- Pie de tarjeta con plataformas cubiertas -->
+          <div class="px-5 py-3.5 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600">
+            <span class="font-medium">Desliza el control central para comparar</span>
+            <div class="flex items-center gap-2 font-mono text-[11px]">
+              <span class="bg-white border border-slate-200 px-2 py-0.5 rounded text-slate-700">Google</span>
+              <span class="bg-white border border-slate-200 px-2 py-0.5 rounded text-slate-700">Apple</span>
+              <span class="bg-white border border-slate-200 px-2 py-0.5 rounded text-slate-700">Bing</span>
+            </div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Sección Editorial Clara: Análisis de Exposición -->
-  <section id="exposicion" class="bg-alabaster text-obsidian py-24 border-b hairline-light">
-    <div class="max-w-7xl mx-auto px-6">
-      <div class="grid lg:grid-cols-12 gap-12 mb-16 items-end">
-        <div class="lg:col-span-7">
-          <p class="font-mono text-xs tracking-[0.2em] uppercase text-zinc-500 mb-3">01 / Evaluación de Riesgo Patrimonial</p>
-          <h2 class="font-serif text-3xl sm:text-5xl font-medium leading-tight text-obsidian">
-            La cartografía a pie de calle constituye una auditoría abierta de su seguridad física.
-          </h2>
-        </div>
-        <div class="lg:col-span-5">
-          <p class="text-zinc-600 text-sm sm:text-base leading-relaxed">
-            Cualquier tercero puede examinar desde un terminal remoto la altura de los cerramientos perimetrales, el ángulo muerto de las cámaras, los sistemas de cierre y la presencia habitual de vehículos en su propiedad.
-          </p>
-        </div>
-      </div>
-
-      <div class="grid md:grid-cols-3 border-t border-l hairline-light">
-        <div class="p-8 sm:p-10 border-r border-b hairline-light bg-white/60">
-          <span class="font-mono text-xs text-zinc-400 block mb-6">VULNERABILIDAD 01</span>
-          <h3 class="font-serif text-2xl font-semibold mb-3">Reconocimiento previo del inmueble</h3>
-          <p class="text-sm text-zinc-600 leading-relaxed">
-            Evita que grupos organizados estudien vías de acceso, puntos ciegos, cerraduras o estado de ocupación de viviendas unifamiliares y segundas residencias sin desplazarse al lugar.
-          </p>
-        </div>
-
-        <div class="p-8 sm:p-10 border-r border-b hairline-light bg-white/60">
-          <span class="font-mono text-xs text-zinc-400 block mb-6">VULNERABILIDAD 02</span>
-          <h3 class="font-serif text-2xl font-semibold mb-3">Trazabilidad familiar y patrimonial</h3>
-          <p class="text-sm text-zinc-600 leading-relaxed">
-            Impide la vinculación pública entre su domicilio fiscal o residencial, sus vehículos estacionados, reformas recientes y detalles interiores captados desde la vía pública.
-          </p>
-        </div>
-
-        <div class="p-8 sm:p-10 border-r border-b hairline-light bg-white/60">
-          <span class="font-mono text-xs text-zinc-400 block mb-6">VULNERABILIDAD 03</span>
-          <h3 class="font-serif text-2xl font-semibold mb-3">Persistencia en portales e índices</h3>
-          <p class="text-sm text-zinc-600 leading-relaxed">
-            Tras una compraventa, los planos interiores y fotografías de anuncios antiguos suelen permanecer indexados. Ejecutamos su retirada al amparo del Reglamento General de Protección de Datos.
-          </p>
-        </div>
+  <!-- Barra de Plataformas Cubiertas -->
+  <section class="bg-slate-50 py-8 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">
+        Tramitación oficial de supresión en:
+      </p>
+      <div class="flex flex-wrap items-center justify-center gap-6 sm:gap-10 text-sm font-bold text-slate-700">
+        <span>Google Street View</span>
+        <span class="text-slate-300">•</span>
+        <span>Apple Look Around</span>
+        <span class="text-slate-300">•</span>
+        <span>Bing Streetside</span>
+        <span class="text-slate-300">•</span>
+        <span>Portales Inmobiliarios (RGPD)</span>
       </div>
     </div>
   </section>
 
-  <!-- Protocolo de Actuación -->
-  <section id="protocolo" class="bg-obsidian py-24 border-b hairline-dark">
-    <div class="max-w-7xl mx-auto px-6">
-      <div class="max-w-2xl mb-16">
-        <p class="font-mono text-xs tracking-[0.2em] uppercase text-champagne mb-3">02 / Metodología de Ejecución</p>
-        <h2 class="font-serif text-3xl sm:text-5xl font-medium text-white leading-tight">
-          Tres fases documentadas con trazabilidad jurídica.
+  <!-- Qué protegemos (3 pilares claros) -->
+  <section id="cobertura" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="max-w-2xl mb-14">
+        <span class="text-blue-600 font-semibold text-xs uppercase tracking-wider">Seguridad Preventiva</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mt-2 mb-4">
+          Por qué ocultar tu vivienda de los mapas a pie de calle
         </h2>
+        <p class="text-slate-600 text-base leading-relaxed">
+          Los vehículos de mapeo capturan imágenes en alta resolución que permiten estudiar tu propiedad al detalle sin acercarse a tu calle.
+        </p>
       </div>
 
       <div class="grid md:grid-cols-3 gap-8">
-        <div class="border hairline-dark bg-charcoal p-8">
-          <div class="flex items-center justify-between font-mono text-xs text-champagne mb-6">
-            <span>FASE I · ADMISIÓN</span>
-            <span>02 MIN</span>
+        <div class="p-7 rounded-2xl border border-slate-200 bg-white hover:border-blue-300 transition shadow-sm">
+          <div class="w-11 h-11 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mb-5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z" />
+            </svg>
           </div>
-          <h3 class="font-serif text-2xl text-white mb-3">Validación Cartográfica</h3>
-          <p class="text-sm text-zinc-400 leading-relaxed">
-            Usted localiza el inmueble sobre nuestro directorio oficial, delimita los elementos a suprimir (fachada, accesos, vehículos) y otorga mandato expreso de representación.
+          <h3 class="text-lg font-bold text-slate-900 mb-2">Evita el reconocimiento previo</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Oculta la altura de tus muros, puntos ciegos de cámaras de seguridad, cerraduras, ventanas accesibles y vías de entrada ante posibles intrusiones u okupación.
           </p>
         </div>
 
-        <div class="border hairline-dark bg-charcoal p-8">
-          <div class="flex items-center justify-between font-mono text-xs text-champagne mb-6">
-            <span>FASE II · EJECUCIÓN</span>
-            <span>&lt; 72 HORAS</span>
+        <div class="p-7 rounded-2xl border border-slate-200 bg-white hover:border-blue-300 transition shadow-sm">
+          <div class="w-11 h-11 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mb-5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.98 8.223A10.477 10.477 0 001.934 12C3.226 16.338 7.244 19.5 12 19.5c.993 0 1.953-.138 2.863-.395M6.228 6.228A10.45 10.45 0 0112 4.5c4.756 0 8.773 3.162 10.065 7.498a10.523 10.523 0 01-4.293 5.774M6.228 6.228L3 3m3.228 3.228l3.65 3.65m7.894 7.894L21 21m-3.228-3.228l-3.65-3.65m0 0a3 3 0 10-4.243-4.243m4.242 4.242L9.88 9.88" />
+            </svg>
           </div>
-          <h3 class="font-serif text-2xl text-white mb-3">Tramitación Multiplataforma</h3>
-          <p class="text-sm text-zinc-400 leading-relaxed">
-            Auditamos todos los ángulos panorámicos disponibles, levantamos evidencia inicial fechada y presentamos los requerimientos técnicos ante Google, Apple y Bing.
+          <h3 class="text-lg font-bold text-slate-900 mb-2">Privacidad de vehículos y entorno</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Impide que terceros vinculen tu domicilio con los coches estacionados en tu parcela, reformas recientes o detalles visibles desde la vía pública.
           </p>
         </div>
 
-        <div class="border hairline-dark bg-charcoal p-8">
-          <div class="flex items-center justify-between font-mono text-xs text-champagne mb-6">
-            <span>FASE III · CERTIFICACIÓN</span>
-            <span>DÍA 30 PURGA</span>
+        <div class="p-7 rounded-2xl border border-slate-200 bg-white hover:border-blue-300 transition shadow-sm">
+          <div class="w-11 h-11 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mb-5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
+            </svg>
           </div>
-          <h3 class="font-serif text-2xl text-white mb-3">Dossier PDF y Borrado Total</h3>
-          <p class="text-sm text-zinc-400 leading-relaxed">
-            Recibe su Certificado de Ejecución con capturas comparativas y justificantes oficiales. Transcurridos 30 días, destruimos irreversiblemente todo registro de su vivienda.
+          <h3 class="text-lg font-bold text-slate-900 mb-2">Retirada en portales inmobiliarios</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Si compraste tu casa hace poco, solicitamos bajo RGPD la eliminación de fotos interiores y planos publicados en anuncios antiguos de Internet.
           </p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Honorarios -->
-  <section id="honorarios" class="bg-alabaster text-obsidian py-24 border-b hairline-light">
-    <div class="max-w-6xl mx-auto px-6">
-      <div class="text-center max-w-2xl mx-auto mb-16">
-        <p class="font-mono text-xs tracking-[0.2em] uppercase text-zinc-500 mb-3">03 / Estructura de Honorarios</p>
-        <h2 class="font-serif text-3xl sm:text-5xl font-medium text-obsidian mb-4">
-          Tarifas cerradas por expediente
+  <!-- Cómo Funciona -->
+  <section id="como-funciona" class="py-20 bg-slate-50 border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-blue-600 font-semibold text-xs uppercase tracking-wider">Proceso Estándar</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mt-2 mb-3">
+          De exposición pública a blindaje en 3 pasos
         </h2>
-        <p class="text-sm sm:text-base text-zinc-600">
-          Sin cuotas recurrentes ni costes ocultos. Seleccione el alcance requerido para preconfigurar su solicitud.
-        </p>
+        <p class="text-slate-600">Sin trámites complejos ni pérdida de tiempo. Nos encargamos de toda la gestión técnica.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="w-9 h-9 rounded-full bg-slate-900 text-white font-bold text-sm flex items-center justify-center mb-5">1</div>
+          <h3 class="text-lg font-bold text-slate-900 mb-2">Verifica tu dirección</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Localiza tu calle y número en nuestro directorio oficial conectado al Instituto Geográfico Nacional, selecciona qué elementos ocultar y confirma la autorización.
+          </p>
+        </div>
+
+        <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="w-9 h-9 rounded-full bg-slate-900 text-white font-bold text-sm flex items-center justify-center mb-5">2</div>
+          <h3 class="text-lg font-bold text-slate-900 mb-2">Ejecución en menos de 72h</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Capturamos la evidencia inicial de todos los ángulos visibles y tramitamos las solicitudes de remoción en Google Street View, Apple Maps y Bing.
+          </p>
+        </div>
+
+        <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="w-9 h-9 rounded-full bg-blue-600 text-white font-bold text-sm flex items-center justify-center mb-5">3</div>
+          <h3 class="text-lg font-bold text-slate-900 mb-2">Recibe tu Informe PDF</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Te entregamos un dossier con las pruebas comparativas Antes/Después y los comprobantes de solicitud. A los 30 días destruimos todos tus datos.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tarifas -->
+  <section id="tarifas" class="py-20 bg-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-blue-600 font-semibold text-xs uppercase tracking-wider">Tarifas Transparentes</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mt-2 mb-3">
+          Pago único, sin cuotas mensuales
+        </h2>
+        <p class="text-slate-600">Elige el nivel de cobertura para tu vivienda y completa tu solicitud abajo.</p>
       </div>
 
       <div class="grid md:grid-cols-2 gap-8 items-stretch">
-        <!-- Nivel 1 -->
-        <div class="bg-obsidian text-white p-8 sm:p-10 border border-obsidian flex flex-col justify-between shadow-2xl">
+        <!-- Plan 1 -->
+        <div class="rounded-2xl border-2 border-blue-600 bg-white p-8 shadow-xl shadow-blue-950/5 flex flex-col justify-between">
           <div>
-            <div class="flex items-center justify-between mb-6">
-              <span class="font-mono text-[11px] tracking-widest uppercase text-champagne border border-champagne/40 px-3 py-1">
-                Estándar Residencial
-              </span>
-              <span class="font-mono text-xs text-zinc-400">REF: BVM-01</span>
+            <div class="flex items-center justify-between mb-4">
+              <span class="bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full">Más solicitado</span>
+              <span class="font-mono text-xs text-slate-400">PLAN ESTÁNDAR</span>
             </div>
-            <h3 class="font-serif text-3xl font-medium mb-2">Blindaje Visual de Mapas</h3>
-            <p class="text-sm text-zinc-400 mb-8">Supresión permanente de fachada y accesos en sistemas cartográficos públicos.</p>
+            <h3 class="text-2xl font-extrabold text-slate-900">Blindaje Visual de Mapas</h3>
+            <p class="text-sm text-slate-600 mt-1">Para chalets, viviendas unifamiliares y propiedades privadas.</p>
 
-            <div class="pb-8 mb-8 border-b hairline-dark flex items-baseline gap-3">
-              <span class="font-serif text-5xl font-semibold text-white">59 €</span>
-              <span class="font-mono text-xs text-zinc-400 uppercase">Pago único · IVA incluido</span>
+            <div class="my-6 pb-6 border-b border-slate-100 flex items-baseline gap-2">
+              <span class="text-5xl font-extrabold text-slate-900">59 €</span>
+              <span class="text-sm text-slate-500">pago único (IVA incl.)</span>
             </div>
 
-            <ul class="space-y-4 text-sm text-zinc-300 mb-10">
-              <li class="flex items-start gap-3">
-                <span class="text-champagne font-mono mt-0.5">—</span>
-                <span>Supresión permanente en <strong>Google Street View</strong> (todos los ángulos de vía).</span>
+            <ul class="space-y-3.5 text-sm text-slate-700 mb-8">
+              <li class="flex items-start gap-2.5">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span>Difuminado permanente en <strong>Google Street View</strong> (todos los ángulos)</span>
               </li>
-              <li class="flex items-start gap-3">
-                <span class="text-champagne font-mono mt-0.5">—</span>
-                <span>Requerimiento técnico en <strong>Apple Maps (Look Around)</strong> y <strong>Bing Streetside</strong>.</span>
+              <li class="flex items-start gap-2.5">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span>Tramitación en <strong>Apple Maps (Look Around)</strong> y <strong>Bing Streetside</strong></span>
               </li>
-              <li class="flex items-start gap-3">
-                <span class="text-champagne font-mono mt-0.5">—</span>
-                <span><strong>Dossier Certificado en PDF</strong> con comparativa fechada Antes / Después.</span>
+              <li class="flex items-start gap-2.5">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Informe Certificado en PDF</strong> con capturas Antes y Después</span>
               </li>
-              <li class="flex items-start gap-3">
-                <span class="text-champagne font-mono mt-0.5">—</span>
-                <span>Ejecución del <strong>Protocolo Cero Rastro</strong> a los 30 días de la entrega.</span>
+              <li class="flex items-start gap-2.5">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Garantía Cero Rastro:</strong> borrado total de datos a los 30 días</span>
               </li>
             </ul>
           </div>
 
           <button
             type="button"
-            onclick="selectPlan('Blindaje Visual de Mapas — 59 €', 59)"
-            class="w-full bg-champagne hover:bg-champagneLight text-obsidian text-xs font-semibold tracking-[0.16em] uppercase py-4 transition cursor-pointer">
-            Seleccionar Blindaje Visual →
+            onclick="selectPlan(59)"
+            class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-4 rounded-xl transition cursor-pointer shadow-sm">
+            Seleccionar Blindaje Visual — 59 €
           </button>
         </div>
 
-        <!-- Nivel 2 -->
-        <div class="bg-white text-obsidian p-8 sm:p-10 border hairline-light flex flex-col justify-between">
+        <!-- Plan 2 -->
+        <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-8 flex flex-col justify-between">
           <div>
-            <div class="flex items-center justify-between mb-6">
-              <span class="font-mono text-[11px] tracking-widest uppercase text-zinc-700 bg-zinc-100 border hairline-light px-3 py-1">
-                Cobertura Patrimonial
-              </span>
-              <span class="font-mono text-xs text-zinc-400">REF: LHR-02</span>
+            <div class="flex items-center justify-between mb-4">
+              <span class="bg-slate-200 text-slate-800 text-xs font-bold px-3 py-1 rounded-full">Protección Integral</span>
+              <span class="font-mono text-xs text-slate-400">PLAN COMPLETO</span>
             </div>
-            <h3 class="font-serif text-3xl font-medium mb-2">Limpieza de Huella Residencial</h3>
-            <p class="text-sm text-zinc-600 mb-8">Para compradores recientes, directivos y propietarios que exigen desindexación integral.</p>
+            <h3 class="text-2xl font-extrabold text-slate-900">Limpieza de Huella Residencial</h3>
+            <p class="text-sm text-slate-600 mt-1">Ideal tras comprar una vivienda o para máxima discreción.</p>
 
-            <div class="pb-8 mb-8 border-b hairline-light flex items-baseline gap-3">
-              <span class="font-serif text-5xl font-semibold text-obsidian">199 €</span>
-              <span class="font-mono text-xs text-zinc-500 uppercase">Pago único · IVA incluido</span>
+            <div class="my-6 pb-6 border-b border-slate-200/80 flex items-baseline gap-2">
+              <span class="text-5xl font-extrabold text-slate-900">199 €</span>
+              <span class="text-sm text-slate-500">pago único (IVA incl.)</span>
             </div>
 
-            <ul class="space-y-4 text-sm text-zinc-700 mb-10">
-              <li class="flex items-start gap-3">
-                <span class="text-obsidian font-mono mt-0.5">—</span>
-                <span><strong>Incluye íntegramente el Blindaje Visual de Mapas (BVM-01).</strong></span>
+            <ul class="space-y-3.5 text-sm text-slate-700 mb-8">
+              <li class="flex items-start gap-2.5">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Todo lo incluido en Blindaje Visual de Mapas</strong></span>
               </li>
-              <li class="flex items-start gap-3">
-                <span class="text-obsidian font-mono mt-0.5">—</span>
-                <span>Solicitud legal RGPD de retirada de fotografías y planos en <strong>portales inmobiliarios</strong> (Idealista, Fotocasa, Habitaclia).</span>
+              <li class="flex items-start gap-2.5">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span>Retirada RGPD de fotos y planos en <strong>portales inmobiliarios</strong> (Idealista, Fotocasa, etc.)</span>
               </li>
-              <li class="flex items-start gap-3">
-                <span class="text-obsidian font-mono mt-0.5">—</span>
-                <span>Auditoría de exposición OSINT vinculada a la dirección exacta del inmueble.</span>
+              <li class="flex items-start gap-2.5">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span>Auditoría de datos públicos vinculados a tu dirección</span>
               </li>
-              <li class="flex items-start gap-3">
-                <span class="text-obsidian font-mono mt-0.5">—</span>
-                <span>Seguimiento prioritario y verificación de desindexación durante <strong>60 días</strong>.</span>
+              <li class="flex items-start gap-2.5">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span>Seguimiento prioritario durante 60 días</span>
               </li>
             </ul>
           </div>
 
           <button
             type="button"
-            onclick="selectPlan('Limpieza de Huella Residencial — 199 €', 199)"
-            class="w-full border border-obsidian hover:bg-obsidian hover:text-white text-obsidian text-xs font-semibold tracking-[0.16em] uppercase py-4 transition cursor-pointer">
-            Seleccionar Cobertura Patrimonial →
+            onclick="selectPlan(199)"
+            class="w-full bg-slate-900 hover:bg-slate-800 text-white font-semibold py-4 rounded-xl transition cursor-pointer">
+            Seleccionar Limpieza Integral — 199 €
           </button>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Consola de Admisión y Verificación Cartográfica (Sustituye formularios externos básicos) -->
-  <section id="solicitud" class="bg-obsidian py-24 border-b hairline-dark">
-    <div class="max-w-4xl mx-auto px-6">
-      <div class="mb-12">
-        <div class="flex flex-wrap items-center justify-between gap-4 mb-3">
-          <p class="font-mono text-xs tracking-[0.2em] uppercase text-champagne">04 / Consola de Admisión y Directorio Oficial</p>
-          <span class="font-mono text-[11px] text-emerald-400 flex items-center gap-2">
-            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-            DIRECTORIO CARTOGRÁFICO ACTIVO
-          </span>
-        </div>
-        <h2 class="font-serif text-3xl sm:text-5xl font-medium text-white leading-tight mb-3">
-          Apertura de Expediente Técnico
+  <!-- Formulario Oficial con Directorio Cartográfico Dual (IGN CartoCiudad + OSM) -->
+  <section id="solicitud" class="py-20 bg-slate-50 border-t border-slate-200">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-10">
+        <span class="inline-flex items-center gap-2 bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-semibold px-3 py-1 rounded-full mb-3">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+          Directorio Oficial Conectado (IGN España · CartoCiudad)
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+          Solicita el blindaje de tu vivienda
         </h2>
-        <p class="text-sm sm:text-base text-zinc-400">
-          Introduzca la vía y número del inmueble para comprobar su registro cartográfico oficial antes de proceder al pago.
+        <p class="text-slate-600 text-sm sm:text-base mt-2">
+          Comprueba tu dirección en el directorio oficial y elige tu método de pago seguro.
         </p>
       </div>
 
-      <form id="intakeForm" class="bg-charcoal border hairline-dark p-6 sm:p-10 space-y-8" novalidate>
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-xl shadow-slate-200/50 p-6 sm:p-10 space-y-7">
 
-        <!-- Paso 1: Servicio seleccionado -->
+        <!-- 1. Selección de Plan -->
         <div>
-          <label class="block font-mono text-[11px] tracking-[0.16em] uppercase text-zinc-400 mb-3">
-            1. Modalidad de Intervención
+          <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">
+            1. Elige tu nivel de protección
           </label>
           <div class="grid sm:grid-cols-2 gap-3">
             <label class="cursor-pointer">
-              <input type="radio" name="plan" value="Blindaje Visual de Mapas — 59 €" data-price="59" class="peer sr-only" checked onchange="updateSelectedPlanLabel()" />
-              <div class="p-4 border hairline-dark peer-checked:border-champagne peer-checked:bg-champagne/5 transition flex items-center justify-between">
+              <input type="radio" name="plan" value="Blindaje Visual de Mapas — 59 €" data-price="59" class="peer sr-only" checked onchange="syncPaymentLabels()" />
+              <div class="p-4 rounded-xl border-2 border-slate-200 peer-checked:border-blue-600 peer-checked:bg-blue-50/40 transition flex items-center justify-between">
                 <div>
-                  <span class="block text-sm font-medium text-white">Blindaje Visual de Mapas</span>
-                  <span class="block font-mono text-[11px] text-zinc-400 mt-0.5">Google, Apple y Bing</span>
+                  <span class="block font-bold text-sm text-slate-900">Blindaje Visual Mapas</span>
+                  <span class="block text-xs text-slate-500">Google, Apple y Bing</span>
                 </div>
-                <span class="font-serif text-xl text-champagne font-semibold">59 €</span>
+                <span class="font-display font-extrabold text-lg text-blue-600">59 €</span>
               </div>
             </label>
 
             <label class="cursor-pointer">
-              <input type="radio" name="plan" value="Limpieza de Huella Residencial — 199 €" data-price="199" class="peer sr-only" onchange="updateSelectedPlanLabel()" />
-              <div class="p-4 border hairline-dark peer-checked:border-champagne peer-checked:bg-champagne/5 transition flex items-center justify-between">
+              <input type="radio" name="plan" value="Limpieza de Huella Residencial — 199 €" data-price="199" class="peer sr-only" onchange="syncPaymentLabels()" />
+              <div class="p-4 rounded-xl border-2 border-slate-200 peer-checked:border-blue-600 peer-checked:bg-blue-50/40 transition flex items-center justify-between">
                 <div>
-                  <span class="block text-sm font-medium text-white">Limpieza de Huella Integral</span>
-                  <span class="block font-mono text-[11px] text-zinc-400 mt-0.5">Mapas + Portales RGPD</span>
+                  <span class="block font-bold text-sm text-slate-900">Limpieza Huella Integral</span>
+                  <span class="block text-xs text-slate-500">Mapas + Portales RGPD</span>
                 </div>
-                <span class="font-serif text-xl text-champagne font-semibold">199 €</span>
+                <span class="font-display font-extrabold text-lg text-slate-900">199 €</span>
               </div>
             </label>
           </div>
         </div>
 
-        <!-- Paso 2: Directorio Oficial de Direcciones -->
+        <!-- 2. Directorio Oficial de Direcciones -->
         <div class="relative">
           <div class="flex items-center justify-between mb-2">
-            <label for="addressSearch" class="block font-mono text-[11px] tracking-[0.16em] uppercase text-zinc-400">
-              2. Comprobación en Directorio de Direcciones *
+            <label for="addressInput" class="block text-xs font-bold uppercase tracking-wider text-slate-500">
+              2. Dirección de la vivienda (Comprobación en directorio) *
             </label>
-            <span id="directoryStatus" class="font-mono text-[11px] text-zinc-500">
-              ESCRIBA CALLE Y NÚMERO
+            <span id="dirStatusBadge" class="text-xs font-medium text-slate-400">
+              Escribe calle y número
             </span>
           </div>
 
           <div class="relative">
             <input
               type="text"
-              id="addressSearch"
+              id="addressInput"
               autocomplete="off"
-              placeholder="Ej. Calle de Serrano 45, Madrid o Avenida de la Libertad 12, Donostia"
-              class="w-full bg-obsidian border hairline-dark focus:border-champagne focus:outline-none text-white text-sm px-4 py-4 pr-28 placeholder:text-zinc-600 transition"
+              placeholder="Ej. San Prudencio kalea 12, Vitoria o Calle Serrano 45, Madrid"
+              class="w-full rounded-xl border border-slate-300 focus:border-blue-600 focus:ring-4 focus:ring-blue-600/10 focus:outline-none text-slate-900 text-sm px-4 py-3.5 pr-24 transition"
             />
             <button
               type="button"
-              id="clearAddressBtn"
-              onclick="resetAddressVerification()"
-              class="hidden absolute right-3 top-1/2 -translate-y-1/2 font-mono text-[10px] uppercase tracking-wider text-zinc-400 hover:text-white border hairline-dark px-2.5 py-1 bg-charcoal">
+              id="resetDirBtn"
+              onclick="clearVerifiedAddress()"
+              class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-xs font-semibold text-slate-600 hover:text-slate-900 bg-slate-100 hover:bg-slate-200 px-3 py-1.5 rounded-lg transition cursor-pointer">
               Cambiar
             </button>
           </div>
 
-          <!-- Desplegable de resultados del directorio -->
-          <div id="directoryDropdown" class="hidden absolute left-0 right-0 z-30 mt-1 bg-charcoal border border-champagne/40 shadow-2xl max-h-72 overflow-y-auto directory-scroll">
+          <!-- Desplegable de sugerencias del directorio -->
+          <div id="dirDropdown" class="hidden absolute left-0 right-0 z-30 mt-1.5 bg-white rounded-xl border border-slate-200 shadow-2xl max-h-72 overflow-y-auto divide-y divide-slate-100">
           </div>
 
-          <!-- Ficha de Dirección Verificada -->
-          <div id="verifiedAddressCard" class="hidden mt-3 bg-obsidian border border-emerald-500/40 p-4">
-            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3 border-b hairline-dark">
-              <div class="flex items-center gap-2">
-                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-                <span class="font-mono text-[11px] tracking-wider uppercase text-emerald-400 font-medium">
-                  Inmueble Localizado en Directorio Cartográfico
-                </span>
-              </div>
-              <span id="verifiedCoords" class="font-mono text-[11px] text-zinc-400"></span>
+          <!-- Tarjeta de Dirección Verificada -->
+          <div id="verifiedBox" class="hidden mt-3 rounded-xl bg-emerald-50/70 border border-emerald-200 p-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <span class="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-800">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-emerald-600" viewBox="0 0 20 20" fill="currentColor">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z" clip-rule="evenodd" />
+                </svg>
+                Dirección Oficial Verificada
+              </span>
+              <span id="verifiedSourceTag" class="font-mono text-[11px] text-emerald-700 bg-white px-2 py-0.5 rounded border border-emerald-200"></span>
             </div>
 
-            <div class="grid sm:grid-cols-3 gap-3 text-xs mb-3">
-              <div class="sm:col-span-2">
-                <span class="block font-mono text-[10px] text-zinc-500 uppercase">Vía Normalizada</span>
-                <span id="verifiedStreet" class="text-white font-medium"></span>
-              </div>
-              <div>
-                <span class="block font-mono text-[10px] text-zinc-500 uppercase">CP / Localidad</span>
-                <span id="verifiedCity" class="text-white font-medium"></span>
-              </div>
-            </div>
-
-            <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t hairline-dark">
-              <span class="font-mono text-[10px] text-zinc-500">REF CARTOGRÁFICA: <strong id="verifiedOsmId" class="text-zinc-300"></strong></span>
-              <a id="streetViewInspectLink" href="#" target="_blank" rel="noopener noreferrer" class="font-mono text-[11px] text-champagne hover:underline">
-                Auditar exposición actual en Street View ↗
+            <p id="verifiedFullText" class="text-sm font-semibold text-slate-900"></p>
+            <div class="mt-2 pt-2 border-t border-emerald-200/70 flex flex-wrap items-center justify-between gap-2 text-xs">
+              <span id="verifiedGpsText" class="font-mono text-slate-600"></span>
+              <a id="auditStreetViewLink" href="#" target="_blank" rel="noopener noreferrer" class="font-semibold text-blue-700 hover:underline">
+                Ver estado actual en Google Street View ↗
               </a>
             </div>
           </div>
 
-          <!-- Opción manual para fincas sin numeración -->
-          <div class="mt-2.5 flex items-center justify-between">
-            <button type="button" onclick="toggleManualCoords()" class="font-mono text-[11px] text-zinc-500 hover:text-zinc-300 underline underline-offset-4">
-              ¿Finca rústica u obra nueva sin numeración? Introducir enlace de Google Maps
+          <!-- Opción alternativa manual -->
+          <div class="mt-2">
+            <button type="button" onclick="toggleManualLink()" class="text-xs text-slate-500 hover:text-blue-600 underline underline-offset-2 cursor-pointer">
+              ¿Finca rústica o vivienda sin número? Pegar enlace de Google Maps
             </button>
-          </div>
-
-          <div id="manualCoordsBox" class="hidden mt-3">
-            <input
-              type="url"
-              id="manualMapsUrl"
-              placeholder="Pegue aquí el enlace exacto de Google Maps (https://maps.app.goo.gl/...)"
-              class="w-full bg-obsidian border hairline-dark focus:border-champagne focus:outline-none text-white text-sm px-4 py-3 placeholder:text-zinc-600"
-            />
+            <div id="manualLinkWrapper" class="hidden mt-2.5">
+              <input
+                type="url"
+                id="manualMapsInput"
+                placeholder="https://maps.app.goo.gl/..."
+                class="w-full rounded-xl border border-slate-300 focus:border-blue-600 focus:outline-none text-sm px-4 py-3 text-slate-900"
+              />
+            </div>
           </div>
         </div>
 
-        <!-- Paso 3: Alcance de Supresión -->
+        <!-- 3. Qué elementos ocultar -->
         <div>
-          <label class="block font-mono text-[11px] tracking-[0.16em] uppercase text-zinc-400 mb-3">
-            3. Elementos a Suprimir en el Perímetro
+          <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">
+            3. Elementos a difuminar
           </label>
-          <div class="grid sm:grid-cols-2 gap-2.5 text-xs text-zinc-300">
-            <label class="flex items-center gap-3 p-3 bg-obsidian border hairline-dark cursor-pointer hover:border-zinc-600">
-              <input type="checkbox" name="scope" value="Fachada principal y cerramientos" checked class="accent-[#C5A47E]" />
-              <span>Fachada principal y cerramientos</span>
+          <div class="grid sm:grid-cols-2 gap-2.5 text-sm text-slate-700">
+            <label class="flex items-center gap-2.5 p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
+              <input type="checkbox" name="scope" value="Fachada completa" checked class="w-4 h-4 accent-blue-600 rounded" />
+              <span>Fachada completa y ventanas</span>
             </label>
-            <label class="flex items-center gap-3 p-3 bg-obsidian border hairline-dark cursor-pointer hover:border-zinc-600">
-              <input type="checkbox" name="scope" value="Accesos, portones y garaje" checked class="accent-[#C5A47E]" />
-              <span>Accesos, portones y garaje</span>
+            <label class="flex items-center gap-2.5 p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
+              <input type="checkbox" name="scope" value="Accesos y garaje" checked class="w-4 h-4 accent-blue-600 rounded" />
+              <span>Puertas, portones y garaje</span>
             </label>
-            <label class="flex items-center gap-3 p-3 bg-obsidian border hairline-dark cursor-pointer hover:border-zinc-600">
-              <input type="checkbox" name="scope" value="Vehículos estacionados en parcela" class="accent-[#C5A47E]" />
-              <span>Vehículos estacionados en parcela</span>
+            <label class="flex items-center gap-2.5 p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
+              <input type="checkbox" name="scope" value="Vehículos en parcela" class="w-4 h-4 accent-blue-600 rounded" />
+              <span>Vehículos estacionados</span>
             </label>
-            <label class="flex items-center gap-3 p-3 bg-obsidian border hairline-dark cursor-pointer hover:border-zinc-600">
-              <input type="checkbox" name="scope" value="Vistas laterales o calles colindantes" class="accent-[#C5A47E]" />
-              <span>Vistas laterales o calles colindantes</span>
+            <label class="flex items-center gap-2.5 p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
+              <input type="checkbox" name="scope" value="Vistas laterales" class="w-4 h-4 accent-blue-600 rounded" />
+              <span>Vistas desde calles laterales</span>
             </label>
           </div>
         </div>
 
-        <!-- Paso 4: Datos del Solicitante -->
+        <!-- 4. Datos de contacto -->
         <div class="grid sm:grid-cols-3 gap-4">
           <div>
-            <label for="clientName" class="block font-mono text-[11px] tracking-[0.14em] uppercase text-zinc-400 mb-2">
-              Nombre y Apellidos *
+            <label for="inputName" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">
+              Nombre completo *
             </label>
             <input
               type="text"
-              id="clientName"
-              required
-              placeholder="Titular o representante"
-              class="w-full bg-obsidian border hairline-dark focus:border-champagne focus:outline-none text-white text-sm px-4 py-3.5 placeholder:text-zinc-600"
+              id="inputName"
+              placeholder="Ej. Laura García"
+              class="w-full rounded-xl border border-slate-300 focus:border-blue-600 focus:outline-none text-sm px-3.5 py-3 text-slate-900"
             />
           </div>
           <div>
-            <label for="clientEmail" class="block font-mono text-[11px] tracking-[0.14em] uppercase text-zinc-400 mb-2">
-              Correo para Dossier PDF *
+            <label for="inputEmail" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">
+              Email (para informe PDF) *
             </label>
             <input
               type="email"
-              id="clientEmail"
-              required
-              placeholder="nombre@dominio.com"
-              class="w-full bg-obsidian border hairline-dark focus:border-champagne focus:outline-none text-white text-sm px-4 py-3.5 placeholder:text-zinc-600"
+              id="inputEmail"
+              placeholder="nombre@correo.com"
+              class="w-full rounded-xl border border-slate-300 focus:border-blue-600 focus:outline-none text-sm px-3.5 py-3 text-slate-900"
             />
           </div>
           <div>
-            <label for="clientPhone" class="block font-mono text-[11px] tracking-[0.14em] uppercase text-zinc-400 mb-2">
-              Teléfono de Contacto *
+            <label for="inputPhone" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">
+              Teléfono *
             </label>
             <input
               type="tel"
-              id="clientPhone"
-              required
+              id="inputPhone"
               placeholder="+34 600 000 000"
-              class="w-full bg-obsidian border hairline-dark focus:border-champagne focus:outline-none text-white text-sm px-4 py-3.5 placeholder:text-zinc-600"
+              class="w-full rounded-xl border border-slate-300 focus:border-blue-600 focus:outline-none text-sm px-3.5 py-3 text-slate-900"
             />
           </div>
         </div>
 
-        <!-- Cláusulas Jurídicas Obligatorias -->
-        <div class="space-y-3 pt-4 border-t hairline-dark text-xs text-zinc-400">
-          <label class="flex items-start gap-3 cursor-pointer">
-            <input type="checkbox" id="consentIrreversible" required class="mt-0.5 accent-[#C5A47E]" />
+        <!-- 5. Aceptaciones legales -->
+        <div class="space-y-3 pt-4 border-t border-slate-200 text-xs text-slate-600">
+          <label class="flex items-start gap-2.5 cursor-pointer">
+            <input type="checkbox" id="checkIrreversible" class="mt-0.5 w-4 h-4 accent-blue-600 rounded" />
             <span>
-              <strong class="text-zinc-200">Declaración de irreversibilidad:</strong> Comprendo que el difuminado aplicado por Google Street View tiene carácter permanente e irreversible una vez ejecutado.
+              Entiendo y acepto que el difuminado en Google Street View es <strong>permanente e irreversible</strong> una vez aplicado.
             </span>
           </label>
-          <label class="flex items-start gap-3 cursor-pointer">
-            <input type="checkbox" id="consentMandate" required class="mt-0.5 accent-[#C5A47E]" />
+          <label class="flex items-start gap-2.5 cursor-pointer">
+            <input type="checkbox" id="checkRgpd" class="mt-0.5 w-4 h-4 accent-blue-600 rounded" />
             <span>
-              <strong class="text-zinc-200">Mandato de gestión y Protocolo Cero Rastro:</strong> Autorizo la tramitación técnica ante las plataformas cartográficas y acepto la destrucción automática de mis datos a los 30 días de la entrega.
+              Autorizo la tramitación ante las plataformas de mapas y acepto la <strong>Política Cero Rastro</strong> (borrado de datos a los 30 días).
             </span>
           </label>
         </div>
 
-        <!-- Mensaje de validación -->
-        <div id="formAlert" class="hidden border border-red-500/50 bg-red-950/30 text-red-200 font-mono text-xs px-4 py-3"></div>
+        <!-- Alerta de validación -->
+        <div id="validationError" class="hidden rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-xs font-medium px-4 py-3"></div>
 
-        <!-- Botones de Ejecución de Pago -->
-        <div class="pt-2 space-y-3">
+        <!-- Botones de pago: Tarjeta/Google Pay y Bizum -->
+        <div class="space-y-3 pt-2">
           <button
             type="button"
-            onclick="submitAndPay('card')"
-            class="w-full bg-champagne hover:bg-champagneLight text-obsidian text-xs font-semibold tracking-[0.16em] uppercase py-4 px-6 transition cursor-pointer flex items-center justify-center gap-3">
-            <span id="payCardLabel">Formalizar Expediente · Tarjeta / Apple Pay / Google Pay (59 €)</span>
+            onclick="startCheckout('card')"
+            class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm py-4 px-5 rounded-xl transition cursor-pointer flex items-center justify-center gap-2.5 shadow-md shadow-blue-600/20">
+            <span id="btnCardText">Pagar con Tarjeta o Google Pay — 59 €</span>
+            <span class="text-[11px] font-bold bg-white text-slate-900 px-2 py-0.5 rounded">G Pay</span>
           </button>
 
           <button
             type="button"
-            onclick="submitAndPay('bizum')"
-            class="w-full bg-obsidian hover:bg-zinc-900 text-white border hairline-dark hover:border-champagne text-xs font-semibold tracking-[0.16em] uppercase py-4 px-6 transition cursor-pointer flex items-center justify-center gap-3">
-            <span id="payBizumLabel">Formalizar Expediente · Pago Inmediato con Bizum (59 €)</span>
+            onclick="startCheckout('bizum')"
+            class="w-full bg-slate-900 hover:bg-slate-800 text-white font-semibold text-sm py-4 px-5 rounded-xl transition cursor-pointer flex items-center justify-center gap-2.5">
+            <span id="btnBizumText">Pagar con Bizum — 59 €</span>
+            <span class="text-[11px] font-bold bg-teal-400 text-slate-950 px-2 py-0.5 rounded">bizum</span>
           </button>
 
-          <p class="text-center font-mono text-[11px] text-zinc-500 pt-2">
-            PASARELA CIFRADA STRIPE TLS 1.3 · SE GENERARÁ SU CÓDIGO DE EXPEDIENTE AL CONTINUAR
+          <p class="text-center text-[11px] text-slate-400 pt-1">
+            Pasarela de pago cifrada SSL mediante Stripe · Se generará tu código de expediente al continuar
           </p>
         </div>
-      </form>
-    </div>
-  </section>
 
-  <!-- Bitácora de Expedientes Recientes (Sustituye testimonios genéricos) -->
-  <section id="expedientes" class="bg-alabaster text-obsidian py-24 border-b hairline-light">
-    <div class="max-w-7xl mx-auto px-6">
-      <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
-        <div>
-          <p class="font-mono text-xs tracking-[0.2em] uppercase text-zinc-500 mb-3">05 / Bitácora de Intervenciones</p>
-          <h2 class="font-serif text-3xl sm:text-5xl font-medium text-obsidian">
-            Registro técnico de actuaciones
-          </h2>
-        </div>
-        <p class="font-mono text-xs text-zinc-500 uppercase">
-          DATOS IDENTIFICATIVOS PURGADOS CONFORME A ART. 17 RGPD
-        </p>
-      </div>
-
-      <div class="grid md:grid-cols-3 gap-6">
-        <div class="bg-white border hairline-light p-7 flex flex-col justify-between">
-          <div>
-            <div class="flex items-center justify-between font-mono text-[11px] text-zinc-500 pb-4 mb-4 border-b hairline-light">
-              <span>EXP. #ER-26-0419</span>
-              <span class="text-emerald-700 font-medium">SUPRIMIDO</span>
-            </div>
-            <h3 class="font-serif text-2xl font-semibold mb-2">Vivienda Unifamiliar · Bizkaia</h3>
-            <p class="text-sm text-zinc-600 leading-relaxed mb-6">
-              Eliminación de visibilidad de acceso principal, sistema de videovigilancia perimetral y dos vehículos estacionados en parcela privada.
-            </p>
-          </div>
-          <div class="font-mono text-[11px] text-zinc-500 space-y-1 pt-4 border-t hairline-light">
-            <div>PLATAFORMAS: GOOGLE · APPLE · BING</div>
-            <div>RESOLUCIÓN: 48H · DATOS PURGADOS</div>
-          </div>
-        </div>
-
-        <div class="bg-white border hairline-light p-7 flex flex-col justify-between">
-          <div>
-            <div class="flex items-center justify-between font-mono text-[11px] text-zinc-500 pb-4 mb-4 border-b hairline-light">
-              <span>EXP. #ER-26-0482</span>
-              <span class="text-emerald-700 font-medium">SUPRIMIDO</span>
-            </div>
-            <h3 class="font-serif text-2xl font-semibold mb-2">Chalet Independiente · Madrid</h3>
-            <p class="text-sm text-zinc-600 leading-relaxed mb-6">
-              Actuación post-compraventa: difuminado en tres ángulos de vía pública y retirada de 34 fotografías interiores y planos en portales inmobiliarios.
-            </p>
-          </div>
-          <div class="font-mono text-[11px] text-zinc-500 space-y-1 pt-4 border-t hairline-light">
-            <div>PLATAFORMAS: STREET VIEW + PORTALES</div>
-            <div>RESOLUCIÓN: 72H · DATOS PURGADOS</div>
-          </div>
-        </div>
-
-        <div class="bg-white border hairline-light p-7 flex flex-col justify-between">
-          <div>
-            <div class="flex items-center justify-between font-mono text-[11px] text-zinc-500 pb-4 mb-4 border-b hairline-light">
-              <span>EXP. #ER-26-0511</span>
-              <span class="text-emerald-700 font-medium">SUPRIMIDO</span>
-            </div>
-            <h3 class="font-serif text-2xl font-semibold mb-2">Residencia Privada · Álava</h3>
-            <p class="text-sm text-zinc-600 leading-relaxed mb-6">
-              Blindaje preventivo para titular de perfil profesional expuesto. Emisión de Certificado de Ejecución y destrucción verificable del expediente.
-            </p>
-          </div>
-          <div class="font-mono text-[11px] text-zinc-500 space-y-1 pt-4 border-t hairline-light">
-            <div>PLATAFORMAS: GOOGLE · APPLE MAPS</div>
-            <div>RESOLUCIÓN: 36H · DATOS PURGADOS</div>
-          </div>
-        </div>
       </div>
     </div>
   </section>
 
-  <!-- Garantías y Preguntas Frecuentes -->
-  <section id="garantias" class="bg-obsidian py-24 border-b hairline-dark">
-    <div class="max-w-4xl mx-auto px-6">
-      <div class="border border-champagne/35 bg-charcoal p-8 sm:p-10 mb-16">
-        <p class="font-mono text-xs tracking-[0.2em] uppercase text-champagne mb-2">Garantía de Confidencialidad</p>
-        <h3 class="font-serif text-2xl sm:text-3xl text-white mb-3">Protocolo Cero Rastro (Retención Máxima 30 Días)</h3>
-        <p class="text-sm text-zinc-400 leading-relaxed">
-          Una agencia de privacidad no debe convertirse en un repositorio de datos sensibles. Transcurridos 30 días naturales desde la entrega de su Dossier Certificado, eliminamos de forma definitiva todas las capturas, coordenadas y metadatos asociados a su inmueble, conservando únicamente el registro contable exigido por la normativa tributaria.
-        </p>
-      </div>
+  <!-- FAQ -->
+  <section id="faq" class="py-20 bg-white border-t border-slate-200">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight mb-8 text-center">
+        Preguntas frecuentes
+      </h2>
 
-      <h2 class="font-serif text-3xl sm:text-4xl text-white mb-8">Cuestiones Técnicas y Jurídicas</h2>
-
-      <div class="divide-y hairline-dark border-y hairline-dark">
-        <details class="group py-6" open>
-          <summary class="font-medium text-white cursor-pointer list-none flex justify-between items-center text-base">
-            <span>¿Puede revertirse el difuminado en Google Street View en el futuro?</span>
-            <span class="font-mono text-champagne text-sm group-open:rotate-45 transition">+</span>
+      <div class="space-y-3">
+        <details class="group rounded-xl border border-slate-200 bg-slate-50/50 p-5" open>
+          <summary class="font-bold text-slate-900 text-sm sm:text-base cursor-pointer list-none flex justify-between items-center">
+            <span>¿El difuminado en Google Street View se puede quitar después?</span>
+            <span class="text-slate-400 group-open:rotate-180 transition">▼</span>
           </summary>
-          <p class="text-sm text-zinc-400 mt-4 leading-relaxed">
-            No. Google aplica la máscara de desenfoque directamente sobre los fotogramas originales de su base de datos, por lo que la operación es permanente e irreversible incluso ante futuras actualizaciones del vehículo de captura.
+          <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+            No. Una vez Google procesa la solicitud y difumina una fachada, el cambio es permanente e irreversible. Por eso solicitamos tu confirmación expresa antes de enviar el requerimiento.
           </p>
         </details>
 
-        <details class="group py-6">
-          <summary class="font-medium text-white cursor-pointer list-none flex justify-between items-center text-base">
-            <span>¿Cuál es el plazo real hasta que la fachada deja de ser visible?</span>
-            <span class="font-mono text-champagne text-sm group-open:rotate-45 transition">+</span>
+        <details class="group rounded-xl border border-slate-200 bg-slate-50/50 p-5">
+          <summary class="font-bold text-slate-900 text-sm sm:text-base cursor-pointer list-none flex justify-between items-center">
+            <span>¿Cuánto tarda en aplicarse el cambio en los mapas?</span>
+            <span class="text-slate-400 group-open:rotate-180 transition">▼</span>
           </summary>
-          <p class="text-sm text-zinc-400 mt-4 leading-relaxed">
-            Ejecutamos todos los requerimientos en un plazo máximo de 72 horas laborables desde la apertura del expediente. Google suele procesar la supresión entre 24 horas y 7 días; Apple Maps y Bing presentan tiempos de propagación variables, entregándose los justificantes individuales de cada plataforma.
+          <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+            Tramitamos todas las solicitudes en un máximo de 72 horas laborables. Google suele aplicar el desenfoque entre 24 horas y 7 días; Apple Maps y Bing pueden tardar un poco más, pero recibirás los justificantes de cada plataforma.
           </p>
         </details>
 
-        <details class="group py-6">
-          <summary class="font-medium text-white cursor-pointer list-none flex justify-between items-center text-base">
-            <span>¿Es necesario aportar escritura de propiedad para el trámite cartográfico?</span>
-            <span class="font-mono text-champagne text-sm group-open:rotate-45 transition">+</span>
+        <details class="group rounded-xl border border-slate-200 bg-slate-50/50 p-5">
+          <summary class="font-bold text-slate-900 text-sm sm:text-base cursor-pointer list-none flex justify-between items-center">
+            <span>¿Qué es la Garantía Cero Rastro de 30 días?</span>
+            <span class="text-slate-400 group-open:rotate-180 transition">▼</span>
           </summary>
-          <p class="text-sm text-zinc-400 mt-4 leading-relaxed">
-            Para el Blindaje Visual de Mapas no se requiere escritura notarial; es suficiente el mandato de representación firmado en la consola de admisión. Únicamente para requerimientos formales RGPD de retirada de anuncios históricos en portales inmobiliarios puede solicitarse acreditación básica de titularidad.
+          <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+            30 días después de enviarte tu Informe Certificado en PDF, eliminamos de forma irreversible las capturas y coordenadas de tu vivienda de nuestros sistemas, conservando únicamente los datos mínimos de facturación exigidos por ley.
           </p>
         </details>
       </div>
     </div>
   </section>
 
-  <!-- Pie Institucional -->
-  <footer class="bg-obsidian text-zinc-500 py-14 text-xs">
-    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
-      <div>
-        <span class="block font-semibold tracking-[0.2em] text-zinc-300 uppercase mb-1">Escudo Residencial</span>
-        <span class="font-mono text-[11px]">© 2026 Gabinete de Privacidad Patrimonial y Cartográfica · España.</span>
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-400 py-12 text-xs border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <div class="flex items-center gap-2 text-white font-display font-bold text-sm">
+        <span>EscudoResidencial</span>
+        <span class="text-slate-500 font-normal">· España</span>
       </div>
-      <div class="flex flex-wrap gap-6 font-mono text-[11px] uppercase tracking-wider">
-        <a href="#garantias" class="hover:text-champagne transition">Aviso Legal</a>
-        <a href="#garantias" class="hover:text-champagne transition">Política RGPD</a>
-        <a href="#garantias" class="hover:text-champagne transition">Protocolo Cero Rastro</a>
+      <p>© 2026 Escudo Residencial. Todos los derechos reservados.</p>
+      <div class="flex gap-5">
+        <a href="#faq" class="hover:text-white transition">Aviso Legal</a>
+        <a href="#faq" class="hover:text-white transition">Privacidad RGPD</a>
+        <a href="#faq" class="hover:text-white transition">Política Cero Rastro</a>
       </div>
     </div>
   </footer>
 
-  <!-- Modal de Confirmación de Expediente antes de Pasarela -->
-  <div id="dossierModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-charcoal border border-champagne/50 max-w-lg w-full p-6 sm:p-8 shadow-2xl">
-      <div class="flex items-center justify-between pb-4 mb-5 border-b hairline-dark">
-        <span class="font-mono text-xs tracking-widest uppercase text-champagne">Expediente Generado</span>
-        <span id="modalDossierCode" class="font-mono text-xs bg-obsidian border hairline-dark px-2.5 py-1 text-white"></span>
+  <!-- Modal de Confirmación de Expediente antes de ir a Stripe -->
+  <div id="checkoutModal" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl border border-slate-200 max-w-md w-full p-6 sm:p-7 shadow-2xl">
+      <div class="flex items-center justify-between pb-4 mb-4 border-b border-slate-100">
+        <span class="text-xs font-bold uppercase tracking-wider text-blue-600">Expediente Registrado</span>
+        <span id="modalRefBadge" class="font-mono text-xs font-semibold bg-slate-100 text-slate-800 px-2.5 py-1 rounded-md"></span>
       </div>
-      <h3 class="font-serif text-2xl sm:text-3xl text-white mb-2">Verificación completada</h3>
-      <p class="text-sm text-zinc-400 mb-6 leading-relaxed">
-        Su dirección ha quedado registrada con el código de referencia superior. Al pulsar continuar accederá a la pasarela cifrada de Stripe para completar el abono.
+
+      <h3 class="text-xl font-extrabold text-slate-900 mb-2">Todo listo para el pago</h3>
+      <p class="text-sm text-slate-600 mb-5">
+        Hemos asociado tu dirección verificada a este expediente. Pulsa continuar para finalizar el pago seguro en Stripe.
       </p>
-      <div id="modalSummaryBox" class="bg-obsidian border hairline-dark p-4 font-mono text-xs text-zinc-300 space-y-1.5 mb-6"></div>
-      <div class="flex flex-col sm:flex-row gap-3">
-        <a id="proceedStripeBtn" href="#" class="flex-1 bg-champagne hover:bg-champagneLight text-obsidian font-semibold text-xs tracking-[0.15em] uppercase py-3.5 px-5 text-center transition">
-          Continuar a Pasarela Stripe →
+
+      <div id="modalDetails" class="bg-slate-50 rounded-xl border border-slate-200 p-4 text-xs text-slate-700 space-y-1.5 mb-6"></div>
+
+      <div class="flex flex-col sm:flex-row gap-2.5">
+        <a id="stripeFinalLink" href="#" class="flex-1 bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm py-3.5 px-4 rounded-xl text-center transition shadow-sm">
+          Continuar al pago →
         </a>
-        <button type="button" onclick="closeDossierModal()" class="border hairline-dark text-zinc-400 hover:text-white font-mono text-xs uppercase px-4 py-3.5">
-          Revisar
+        <button type="button" onclick="closeModal()" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-sm py-3.5 px-4 rounded-xl transition cursor-pointer">
+          Volver
         </button>
       </div>
     </div>
   </div>
 
-  <!-- Lógica Interactiva: Comparador + Directorio Cartográfico + Pasarela -->
+  <!-- Scripts: Comparador + Buscador Oficial Dual (CartoCiudad IGN + Nominatim OSM) + Pasarela -->
   <script>
-    // Configuración de enlaces Stripe (sustituir el de 199 € cuando lo crees)
-    const STRIPE_LINK_59 = "https://buy.stripe.com/eVq7sKgVz1dn7QqgSV1ZS00";
-    const STRIPE_LINK_199 = "https://buy.stripe.com/eVq7sKgVz1dn7QqgSV1ZS00";
-    // Opcional: pega aquí una URL de Webhook (Make.com / Formspree) para recibir copia automática de cada expediente
+    const STRIPE_URL_59 = "https://buy.stripe.com/eVq7sKgVz1dn7QqgSV1ZS00";
+    const STRIPE_URL_199 = "https://buy.stripe.com/eVq7sKgVz1dn7QqgSV1ZS00";
     const WEBHOOK_URL = "";
 
     // 1. Comparador Antes / Después
@@ -848,243 +789,310 @@
     window.addEventListener('resize', syncWidth);
     syncWidth();
 
-    // 2. Sincronización de Tarifas con la Consola
-    function selectPlan(planName, price) {
-      const radios = document.querySelectorAll('input[name="plan"]');
-      radios.forEach(r => {
+    // 2. Selección de planes
+    function selectPlan(price) {
+      document.querySelectorAll('input[name="plan"]').forEach(r => {
         if (Number(r.dataset.price) === price) r.checked = true;
       });
-      updateSelectedPlanLabel();
+      syncPaymentLabels();
       document.getElementById('solicitud').scrollIntoView({ behavior: 'smooth' });
     }
 
-    function updateSelectedPlanLabel() {
+    function syncPaymentLabels() {
       const selected = document.querySelector('input[name="plan"]:checked');
       const price = selected ? selected.dataset.price : '59';
-      document.getElementById('payCardLabel').textContent = `Formalizar Expediente · Tarjeta / Apple Pay / Google Pay (${price} €)`;
-      document.getElementById('payBizumLabel').textContent = `Formalizar Expediente · Pago Inmediato con Bizum (${price} €)`;
+      document.getElementById('btnCardText').textContent = `Pagar con Tarjeta o Google Pay — ${price} €`;
+      document.getElementById('btnBizumText').textContent = `Pagar con Bizum — ${price} €`;
     }
 
-    // 3. Directorio Oficial de Comprobación de Direcciones (Photon / OpenStreetMap API)
-    const addressInput = document.getElementById('addressSearch');
-    const dropdown = document.getElementById('directoryDropdown');
-    const statusLabel = document.getElementById('directoryStatus');
-    const verifiedCard = document.getElementById('verifiedAddressCard');
-    const clearBtn = document.getElementById('clearAddressBtn');
-
-    let verifiedProperty = null;
-    let searchTimeout = null;
-
-    addressInput.addEventListener('input', (e) => {
-      const query = e.target.value.trim();
-      verifiedProperty = null;
-      verifiedCard.classList.add('hidden');
-      clearBtn.classList.add('hidden');
-
-      clearTimeout(searchTimeout);
-      if (query.length < 4) {
-        dropdown.classList.add('hidden');
-        statusLabel.textContent = 'ESCRIBA CALLE Y NÚMERO';
-        statusLabel.className = 'font-mono text-[11px] text-zinc-500';
-        return;
+    // 3. Transferir búsqueda desde el Hero
+    function transferHeroSearch() {
+      const val = document.getElementById('heroAddressInput').value.trim();
+      const target = document.getElementById('addressInput');
+      document.getElementById('solicitud').scrollIntoView({ behavior: 'smooth' });
+      if (val) {
+        clearVerifiedAddress();
+        target.value = val;
+        target.focus();
+        triggerDirectorySearch(val);
+      } else {
+        target.focus();
       }
+    }
 
-      statusLabel.textContent = 'CONSULTANDO DIRECTORIO...';
-      statusLabel.className = 'font-mono text-[11px] text-champagne';
-
-      searchTimeout = setTimeout(() => fetchDirectory(query), 320);
+    document.getElementById('heroAddressInput').addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        transferHeroSearch();
+      }
     });
 
-    async function fetchDirectory(query) {
-      try {
-        // Sesgo geográfico hacia España (lat 40.41, lon -3.70) y filtro de idioma español
-        const url = `https://photon.komoot.io/api/?q=${encodeURIComponent(query)}&limit=6&lang=es&lat=40.4168&lon=-3.7038`;
-        const response = await fetch(url);
-        const data = await response.json();
+    // 4. Directorio Oficial Dual: CartoCiudad (IGN España) + Nominatim (OpenStreetMap España)
+    const addressInput = document.getElementById('addressInput');
+    const dirDropdown = document.getElementById('dirDropdown');
+    const dirStatusBadge = document.getElementById('dirStatusBadge');
+    const verifiedBox = document.getElementById('verifiedBox');
+    const resetDirBtn = document.getElementById('resetDirBtn');
 
-        const features = (data.features || []).filter(f => {
-          const country = (f.properties.country || '').toLowerCase();
-          return country.includes('españa') || country.includes('spain') || !country;
-        });
+    let selectedAddressObj = null;
+    let debounceTimer = null;
 
-        renderDirectoryResults(features);
-      } catch (err) {
-        statusLabel.textContent = 'DIRECTORIO NO DISPONIBLE · USE ENLACE MAPS';
-        statusLabel.className = 'font-mono text-[11px] text-amber-400';
-        dropdown.classList.add('hidden');
-      }
-    }
+    addressInput.addEventListener('input', (e) => {
+      const q = e.target.value.trim();
+      selectedAddressObj = null;
+      verifiedBox.classList.add('hidden');
+      resetDirBtn.classList.add('hidden');
 
-    function renderDirectoryResults(features) {
-      dropdown.innerHTML = '';
-      if (!features.length) {
-        statusLabel.textContent = 'SIN COINCIDENCIAS EXACTAS';
-        statusLabel.className = 'font-mono text-[11px] text-amber-400';
-        dropdown.innerHTML = `
-          <div class="p-4 text-xs text-zinc-400 font-mono">
-            No se halló numeración exacta. Pruebe añadiendo el municipio o utilice el enlace directo de Google Maps abajo.
-          </div>`;
-        dropdown.classList.remove('hidden');
+      clearTimeout(debounceTimer);
+      if (q.length < 3) {
+        dirDropdown.classList.add('hidden');
+        dirStatusBadge.textContent = 'Escribe calle y número';
+        dirStatusBadge.className = 'text-xs font-medium text-slate-400';
         return;
       }
 
-      statusLabel.textContent = `${features.length} REGISTROS ENCONTRADOS`;
-      statusLabel.className = 'font-mono text-[11px] text-emerald-400';
+      dirStatusBadge.textContent = 'Buscando en directorio...';
+      dirStatusBadge.className = 'text-xs font-semibold text-blue-600';
+      debounceTimer = setTimeout(() => triggerDirectorySearch(q), 280);
+    });
 
-      features.forEach(feat => {
-        const p = feat.properties;
-        const [lon, lat] = feat.geometry.coordinates;
-        const streetLine = [p.street || p.name, p.housenumber].filter(Boolean).join(' ');
-        const cityLine = [p.postcode, p.city || p.town || p.village || p.municipality, p.state].filter(Boolean).join(' · ');
+    async function triggerDirectorySearch(query) {
+      const cartoUrl = `https://www.cartociudad.es/geocoder/api/geocoder/candidates?q=${encodeURIComponent(query)}&limit=6`;
+      const nominatimUrl = `https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&countrycodes=es&limit=6&q=${encodeURIComponent(query)}`;
 
-        const item = document.createElement('button');
-        item.type = 'button';
-        item.className = 'w-full text-left px-4 py-3.5 border-b hairline-dark hover:bg-obsidian transition flex items-start justify-between gap-4';
-        item.innerHTML = `
-          <div>
-            <span class="block text-sm font-medium text-white">${streetLine || p.name}</span>
-            <span class="block font-mono text-[11px] text-zinc-400 mt-0.5">${cityLine || 'España'}</span>
-          </div>
-          <span class="shrink-0 font-mono text-[10px] text-champagne border border-champagne/30 px-2 py-0.5 mt-0.5">
-            ${lat.toFixed(4)}, ${lon.toFixed(4)}
-          </span>
-        `;
+      const [cartoRes, nomRes] = await Promise.allSettled([
+        fetch(cartoUrl).then(r => r.ok ? r.json() : []),
+        fetch(nominatimUrl).then(r => r.ok ? r.json() : [])
+      ]);
 
-        item.addEventListener('click', () => {
-          confirmDirectorySelection({
-            street: streetLine || p.name,
-            city: cityLine || 'España',
-            lat: lat.toFixed(6),
-            lon: lon.toFixed(6),
-            osmId: `${p.osm_type || 'N'}-${p.osm_id || '0000'}`
+      const results = [];
+
+      // Procesar resultados de CartoCiudad (IGN)
+      if (cartoRes.status === 'fulfilled' && Array.isArray(cartoRes.value)) {
+        cartoRes.value.forEach(item => {
+          if (!item || !item.address) return;
+          const locality = [item.postalCode, item.muni || item.poblacion, item.province].filter(Boolean).join(' · ');
+          results.push({
+            title: item.address,
+            subtitle: locality || 'España',
+            lat: item.lat || null,
+            lng: item.lng || null,
+            cartoId: item.id || null,
+            cartoType: item.type || null,
+            source: 'IGN CartoCiudad'
           });
         });
+      }
 
-        dropdown.appendChild(item);
+      // Procesar resultados de Nominatim (OpenStreetMap España)
+      if (nomRes.status === 'fulfilled' && Array.isArray(nomRes.value)) {
+        nomRes.value.forEach(item => {
+          const a = item.address || {};
+          const road = [a.road || a.pedestrian || a.square || item.name, a.house_number].filter(Boolean).join(' ');
+          const city = a.city || a.town || a.village || a.municipality || '';
+          const prov = a.province || a.state || '';
+          const subtitle = [a.postcode, city, prov].filter(Boolean).join(' · ');
+          const title = road || item.display_name.split(',').slice(0, 2).join(', ');
+
+          // Evitar duplicados exactos
+          const isDup = results.some(r => r.title.toLowerCase() === title.toLowerCase() && r.subtitle.toLowerCase() === subtitle.toLowerCase());
+          if (!isDup) {
+            results.push({
+              title: title,
+              subtitle: subtitle || 'España',
+              lat: Number(item.lat),
+              lng: Number(item.lon),
+              cartoId: null,
+              cartoType: null,
+              source: 'Directorio OSM'
+            });
+          }
+        });
+      }
+
+      renderDropdown(results.slice(0, 8));
+    }
+
+    function renderDropdown(items) {
+      dirDropdown.innerHTML = '';
+
+      if (!items.length) {
+        dirStatusBadge.textContent = 'Sin resultados exactos';
+        dirStatusBadge.className = 'text-xs font-semibold text-amber-600';
+        dirDropdown.innerHTML = `
+          <div class="p-4 text-xs text-slate-500">
+            No encontramos esa calle exacta. Prueba añadiendo la ciudad (ej. <strong>Vitoria</strong> o <strong>Madrid</strong>) o pega el enlace de Google Maps abajo.
+          </div>`;
+        dirDropdown.classList.remove('hidden');
+        return;
+      }
+
+      dirStatusBadge.textContent = `${items.length} coincidencias encontradas`;
+      dirStatusBadge.className = 'text-xs font-semibold text-emerald-600';
+
+      items.forEach(item => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'w-full text-left px-4 py-3 hover:bg-blue-50/70 transition flex items-center justify-between gap-3 cursor-pointer';
+        btn.innerHTML = `
+          <div>
+            <span class="block text-sm font-semibold text-slate-900">${item.title}</span>
+            <span class="block text-xs text-slate-500 mt-0.5">${item.subtitle}</span>
+          </div>
+          <span class="shrink-0 font-mono text-[10px] font-medium bg-slate-100 text-slate-600 px-2 py-1 rounded">
+            ${item.source}
+          </span>
+        `;
+        btn.addEventListener('click', () => handleSelectCandidate(item));
+        dirDropdown.appendChild(btn);
       });
 
-      dropdown.classList.remove('hidden');
+      dirDropdown.classList.remove('hidden');
     }
 
-    function confirmDirectorySelection(record) {
-      verifiedProperty = record;
-      addressInput.value = `${record.street}, ${record.city}`;
+    async function handleSelectCandidate(item) {
+      dirDropdown.classList.add('hidden');
+      dirStatusBadge.textContent = 'Validando coordenadas...';
+      dirStatusBadge.className = 'text-xs font-semibold text-blue-600';
+
+      let lat = item.lat;
+      let lng = item.lng;
+
+      // Si viene de CartoCiudad como vial sin coordenadas puntuales, las resolvemos con /find
+      if ((!lat || !lng) && item.cartoId && item.cartoType) {
+        try {
+          const findUrl = `https://www.cartociudad.es/geocoder/api/geocoder/find?id=${encodeURIComponent(item.cartoId)}&type=${encodeURIComponent(item.cartoType)}`;
+          const res = await fetch(findUrl);
+          if (res.ok) {
+            const detail = await res.json();
+            lat = detail.lat || lat;
+            lng = detail.lng || lng;
+          }
+        } catch (e) {}
+      }
+
+      selectedAddressObj = {
+        fullAddress: `${item.title} (${item.subtitle})`,
+        lat: lat ? Number(lat).toFixed(6) : null,
+        lng: lng ? Number(lng).toFixed(6) : null,
+        source: item.source
+      };
+
+      addressInput.value = selectedAddressObj.fullAddress;
       addressInput.readOnly = true;
-      addressInput.classList.add('border-emerald-500/50', 'text-emerald-200');
-      dropdown.classList.add('hidden');
-      clearBtn.classList.remove('hidden');
+      addressInput.classList.add('bg-slate-50', 'border-emerald-500', 'font-medium');
+      resetDirBtn.classList.remove('hidden');
 
-      statusLabel.textContent = 'VERIFICADO EN DIRECTORIO';
-      statusLabel.className = 'font-mono text-[11px] text-emerald-400';
+      dirStatusBadge.textContent = 'Verificada ✓';
+      dirStatusBadge.className = 'text-xs font-bold text-emerald-600';
 
-      document.getElementById('verifiedStreet').textContent = record.street;
-      document.getElementById('verifiedCity').textContent = record.city;
-      document.getElementById('verifiedCoords').textContent = `${record.lat}° N, ${record.lon}° E`;
-      document.getElementById('verifiedOsmId').textContent = record.osmId;
-      document.getElementById('streetViewInspectLink').href = `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${record.lat},${record.lon}`;
+      document.getElementById('verifiedFullText').textContent = selectedAddressObj.fullAddress;
+      document.getElementById('verifiedSourceTag').textContent = selectedAddressObj.source;
 
-      verifiedCard.classList.remove('hidden');
+      const auditLink = document.getElementById('auditStreetViewLink');
+      if (selectedAddressObj.lat && selectedAddressObj.lng) {
+        document.getElementById('verifiedGpsText').textContent = `GPS: ${selectedAddressObj.lat}, ${selectedAddressObj.lng}`;
+        auditLink.href = `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${selectedAddressObj.lat},${selectedAddressObj.lng}`;
+      } else {
+        document.getElementById('verifiedGpsText').textContent = 'Registro vial oficial';
+        auditLink.href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(item.title + ' ' + item.subtitle)}`;
+      }
+
+      verifiedBox.classList.remove('hidden');
     }
 
-    function resetAddressVerification() {
-      verifiedProperty = null;
+    function clearVerifiedAddress() {
+      selectedAddressObj = null;
       addressInput.value = '';
       addressInput.readOnly = false;
-      addressInput.classList.remove('border-emerald-500/50', 'text-emerald-200');
-      verifiedCard.classList.add('hidden');
-      clearBtn.classList.add('hidden');
-      statusLabel.textContent = 'ESCRIBA CALLE Y NÚMERO';
-      statusLabel.className = 'font-mono text-[11px] text-zinc-500';
+      addressInput.classList.remove('bg-slate-50', 'border-emerald-500', 'font-medium');
+      verifiedBox.classList.add('hidden');
+      resetDirBtn.classList.add('hidden');
+      dirStatusBadge.textContent = 'Escribe calle y número';
+      dirStatusBadge.className = 'text-xs font-medium text-slate-400';
       addressInput.focus();
     }
 
-    function toggleManualCoords() {
-      document.getElementById('manualCoordsBox').classList.toggle('hidden');
+    function toggleManualLink() {
+      document.getElementById('manualLinkWrapper').classList.toggle('hidden');
     }
 
-    // Cerrar desplegable si se hace clic fuera
     document.addEventListener('click', (e) => {
-      if (!addressInput.contains(e.target) && !dropdown.contains(e.target)) {
-        dropdown.classList.add('hidden');
+      if (!addressInput.contains(e.target) && !dirDropdown.contains(e.target)) {
+        dirDropdown.classList.add('hidden');
       }
     });
 
-    // 4. Validación, Registro de Expediente y Salto a Stripe
-    function showAlert(msg) {
-      const box = document.getElementById('formAlert');
-      box.textContent = msg;
-      box.classList.remove('hidden');
-      box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    // 5. Validación y apertura de modal de pago
+    function showValidationError(msg) {
+      const el = document.getElementById('validationError');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
     }
 
-    async function submitAndPay(method) {
-      const alertBox = document.getElementById('formAlert');
-      alertBox.classList.add('hidden');
+    function startCheckout(method) {
+      const errBox = document.getElementById('validationError');
+      errBox.classList.add('hidden');
 
-      const manualUrl = document.getElementById('manualMapsUrl').value.trim();
-      const name = document.getElementById('clientName').value.trim();
-      const email = document.getElementById('clientEmail').value.trim();
-      const phone = document.getElementById('clientPhone').value.trim();
-      const consentIrreversible = document.getElementById('consentIrreversible').checked;
-      const consentMandate = document.getElementById('consentMandate').checked;
+      const manualLink = document.getElementById('manualMapsInput').value.trim();
+      const name = document.getElementById('inputName').value.trim();
+      const email = document.getElementById('inputEmail').value.trim();
+      const phone = document.getElementById('inputPhone').value.trim();
+      const checkIrreversible = document.getElementById('checkIrreversible').checked;
+      const checkRgpd = document.getElementById('checkRgpd').checked;
 
-      if (!verifiedProperty && !manualUrl) {
-        return showAlert('ERROR DE VALIDACIÓN: Seleccione una dirección verificada en el directorio o aporte un enlace de Google Maps.');
+      if (!selectedAddressObj && !manualLink) {
+        return showValidationError('Selecciona una dirección de la lista del directorio oficial o pega un enlace de Google Maps.');
       }
       if (!name || !email || !email.includes('@') || !phone) {
-        return showAlert('ERROR DE VALIDACIÓN: Complete su nombre, correo electrónico válido y teléfono de contacto.');
+        return showValidationError('Completa tu nombre, correo electrónico válido y teléfono de contacto.');
       }
-      if (!consentIrreversible || !consentMandate) {
-        return showAlert('ERROR DE VALIDACIÓN: Debe aceptar la declaración de irreversibilidad y el mandato de gestión RGPD.');
+      if (!checkIrreversible || !checkRgpd) {
+        return showValidationError('Debes marcar las dos casillas de autorización y aceptación de irreversibilidad.');
       }
 
-      const selectedPlan = document.querySelector('input[name="plan"]:checked');
-      const price = Number(selectedPlan.dataset.price);
-      const scopes = Array.from(document.querySelectorAll('input[name="scope"]:checked')).map(el => el.value);
-      const dossierCode = `ER-26-${Math.floor(1000 + Math.random() * 9000)}`;
+      const planInput = document.querySelector('input[name="plan"]:checked');
+      const price = Number(planInput.dataset.price);
+      const scopes = Array.from(document.querySelectorAll('input[name="scope"]:checked')).map(c => c.value);
+      const refCode = `ER-26-${Math.floor(1000 + Math.random() * 9000)}`;
+      const finalAddress = selectedAddressObj ? selectedAddressObj.fullAddress : manualLink;
 
-      const payload = {
-        expediente: dossierCode,
-        plan: selectedPlan.value,
-        importe_eur: price,
-        metodo_preferido: method === 'bizum' ? 'Bizum' : 'Tarjeta / Wallet',
-        titular: name,
-        email: email,
-        telefono: phone,
-        direccion: verifiedProperty ? `${verifiedProperty.street}, ${verifiedProperty.city}` : manualUrl,
-        coordenadas: verifiedProperty ? `${verifiedProperty.lat}, ${verifiedProperty.lon}` : 'Enlace manual',
-        alcance: scopes.join(', ')
-      };
-
-      // Envío silencioso si hay Webhook configurado
       if (WEBHOOK_URL) {
         try {
           fetch(WEBHOOK_URL, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(payload)
+            body: JSON.stringify({
+              expediente: refCode,
+              plan: planInput.value,
+              metodo: method,
+              nombre: name,
+              email: email,
+              telefono: phone,
+              direccion: finalAddress,
+              alcance: scopes.join(', ')
+            })
           });
         } catch (e) {}
       }
 
-      // Construir URL de Stripe con referencia del expediente y email pre-rellenado
-      const baseStripeUrl = price === 199 ? STRIPE_LINK_199 : STRIPE_LINK_59;
-      const stripeCheckoutUrl = `${baseStripeUrl}?prefilled_email=${encodeURIComponent(email)}&client_reference_id=${encodeURIComponent(dossierCode)}`;
+      const baseUrl = price === 199 ? STRIPE_URL_199 : STRIPE_URL_59;
+      const checkoutUrl = `${baseUrl}?prefilled_email=${encodeURIComponent(email)}&client_reference_id=${encodeURIComponent(refCode)}`;
 
-      document.getElementById('modalDossierCode').textContent = dossierCode;
-      document.getElementById('modalSummaryBox').innerHTML = `
-        <div><span class="text-zinc-500">TITULAR:</span> ${name}</div>
-        <div><span class="text-zinc-500">INMUEBLE:</span> ${payload.direccion}</div>
-        <div><span class="text-zinc-500">COORDENADAS:</span> ${payload.coordenadas}</div>
-        <div><span class="text-zinc-500">SERVICIO:</span> ${selectedPlan.value}</div>
-        <div><span class="text-zinc-500">VÍA DE PAGO:</span> ${method === 'bizum' ? 'Bizum (seleccione pestaña Bizum en Stripe)' : 'Tarjeta / Apple Pay / Google Pay'}</div>
+      document.getElementById('modalRefBadge').textContent = refCode;
+      document.getElementById('modalDetails').innerHTML = `
+        <div><strong>Titular:</strong> ${name}</div>
+        <div><strong>Vivienda:</strong> ${finalAddress}</div>
+        <div><strong>Plan:</strong> ${planInput.value}</div>
+        <div><strong>Método seleccionado:</strong> ${method === 'bizum' ? 'Bizum (elige la pestaña Bizum en Stripe)' : 'Tarjeta / Apple Pay / Google Pay'}</div>
       `;
-      document.getElementById('proceedStripeBtn').href = stripeCheckoutUrl;
-      document.getElementById('dossierModal').classList.remove('hidden');
+      document.getElementById('stripeFinalLink').href = checkoutUrl;
+      document.getElementById('checkoutModal').classList.remove('hidden');
     }
 
-    function closeDossierModal() {
-      document.getElementById('dossierModal').classList.add('hidden');
+    function closeModal() {
+      document.getElementById('checkoutModal').classList.add('hidden');
     }
   </script>
 </body>
