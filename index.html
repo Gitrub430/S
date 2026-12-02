@@ -101,7 +101,7 @@
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between gap-4">
       <a href="#" class="flex items-center gap-3.5 group">
-        <!-- Logotipo SVG ampliado y proporcionado: Escudo arquitectónico + Propiedad Residencial Protegida -->
+        <!-- Logotipo SVG: Escudo arquitectónico + Propiedad Residencial Protegida -->
         <div class="w-11 h-11 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-center shadow-md shadow-slate-900/10 shrink-0 group-hover:border-blue-500/50 transition">
           <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7" viewBox="0 0 32 32" fill="none">
             <defs>
@@ -110,12 +110,9 @@
                 <stop offset="100%" stop-color="#1E3A8A" stop-opacity="0.12" />
               </linearGradient>
             </defs>
-            <!-- Escudo exterior con proporciones amplias -->
             <path d="M16 2.75L5.25 7.1V15.1C5.25 21.95 9.85 28.15 16 29.75C22.15 28.15 26.75 21.95 26.75 15.1V7.1L16 2.75Z" fill="url(#shieldGrad)" stroke="#60A5FA" stroke-width="1.8" stroke-linejoin="round"/>
-            <!-- Silueta nítida de vivienda residencial protegida -->
             <path d="M10.25 15.4L16 10.65L21.75 15.4" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
             <path d="M12 14.3V20.5H20V14.3" stroke="#FFFFFF" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
-            <!-- Acceso blindado -->
             <rect x="14.75" y="16.8" width="2.5" height="3.7" rx="0.6" fill="#34D399"/>
           </svg>
         </div>
@@ -206,7 +203,6 @@
       <!-- Columna Derecha: Tarjeta Interactiva Antes / Después -->
       <div class="lg:col-span-6">
         <div class="bg-white rounded-2xl border border-slate-200 shadow-2xl shadow-slate-200/80 overflow-hidden">
-          <!-- Barra superior -->
           <div class="bg-slate-900 px-4 py-3 flex items-center justify-between text-xs">
             <div class="flex items-center gap-2">
               <span class="w-2.5 h-2.5 rounded-full bg-rose-500"></span>
@@ -226,7 +222,7 @@
               alt="Propiedad residencial expuesta al público sin servicio"
               class="w-full h-full object-cover"
             />
-            <!-- Etiqueta ANTES (z-10, queda oculta al deslizar completamente a la derecha) -->
+            <!-- Etiqueta ANTES -->
             <div class="comparison-before-badge absolute top-4 right-4 bg-slate-950/85 backdrop-blur-md border border-rose-400/40 text-white px-3.5 py-2 rounded-xl shadow-lg pointer-events-none text-right">
               <div class="flex items-center justify-end gap-2">
                 <span class="font-display font-bold text-xs tracking-tight text-rose-300 whitespace-nowrap">Antes (sin nuestro servicio)</span>
@@ -235,7 +231,7 @@
               <p class="text-[11px] font-medium text-slate-200 mt-0.5 whitespace-nowrap">Expuesto al público</p>
             </div>
 
-            <!-- Imagen Superpuesta (DESPUÉS - z-15 para cubrir la etiqueta Antes al llegar al 100%) -->
+            <!-- Imagen Superpuesta (DESPUÉS) -->
             <div class="comparison-after" id="afterLayer">
               <img
                 src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=85"
@@ -264,7 +260,6 @@
             <input type="range" min="0" max="100" value="50" class="comparison-slider" id="sliderInput" aria-label="Comparar antes y después" />
           </div>
 
-          <!-- Pie de tarjeta con iconos de plataformas -->
           <div class="px-5 py-3.5 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600">
             <span class="font-medium">Desliza el eje central para comprobar el resultado</span>
             <div class="flex items-center gap-2 text-[11px] font-semibold">
@@ -284,15 +279,14 @@
     </div>
   </section>
 
-  <!-- Barra de Plataformas Cubiertas con Logos y Colores Oficiales de Referencia -->
+  <!-- Barra de Plataformas Cubiertas -->
   <section class="bg-slate-50 py-8 border-b border-slate-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col lg:flex-row items-center justify-between gap-5">
       <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 shrink-0">
         Tramitación técnica de supresión en:
       </p>
       <div class="flex flex-wrap items-center justify-center gap-4 sm:gap-7 text-sm font-bold text-slate-800">
-        <!-- Google Street View -->
-        <div class="inline-flex items-center gap-2 bg-white border border-slate-200/90 px-3.5 py-2 rounded-xl shadow-xs">
+        <div class="inline-flex items-center gap-2 bg-white border border-slate-200/90 px-3.5 py-2 rounded-xl shadow-sm">
           <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none">
             <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" fill="#EA4335"/>
             <path d="M12 2C8.13 2 5 5.13 5 9c0 1.74.5 3.37 1.41 4.84L12 9V2z" fill="#4285F4"/>
@@ -302,16 +296,14 @@
           <span>Google <span class="text-[#4285F4]">Street View</span></span>
         </div>
 
-        <!-- Apple Look Around -->
-        <div class="inline-flex items-center gap-2 bg-white border border-slate-200/90 px-3.5 py-2 rounded-xl shadow-xs">
+        <div class="inline-flex items-center gap-2 bg-white border border-slate-200/90 px-3.5 py-2 rounded-xl shadow-sm">
           <svg class="w-4 h-4 text-slate-900 shrink-0" viewBox="0 0 24 24" fill="currentColor">
             <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94 1-3.07-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1.01 2.96 1.07.08 2.16-.53 2.83-1.34z"/>
           </svg>
           <span>Apple <span class="text-slate-600">Look Around</span></span>
         </div>
 
-        <!-- Bing Streetside -->
-        <div class="inline-flex items-center gap-2 bg-white border border-slate-200/90 px-3.5 py-2 rounded-xl shadow-xs">
+        <div class="inline-flex items-center gap-2 bg-white border border-slate-200/90 px-3.5 py-2 rounded-xl shadow-sm">
           <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none">
             <path d="M5 3v16.2l4.2 2.4 9.8-5.6v-4.5L11.5 9l2.1 4.7 2.7 1.3-7.1 4V5.3L5 3z" fill="#00809D"/>
             <path d="M11.5 9l7.5 2.5v4.5l-5.4-2.3L11.5 9z" fill="#00B294"/>
@@ -319,8 +311,7 @@
           <span>Bing <span class="text-[#00809D]">Streetside</span></span>
         </div>
 
-        <!-- Portales Inmobiliarios -->
-        <div class="inline-flex items-center gap-2 bg-white border border-slate-200/90 px-3.5 py-2 rounded-xl shadow-xs">
+        <div class="inline-flex items-center gap-2 bg-white border border-slate-200/90 px-3.5 py-2 rounded-xl shadow-sm">
           <svg class="w-4 h-4 text-emerald-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5L12 3l9 7.5M5 9.5V20h14V9.5" />
           </svg>
@@ -546,7 +537,6 @@
       </div>
 
       <div class="grid md:grid-cols-3 gap-7">
-        <!-- Valoración 1 -->
         <article class="bg-white rounded-2xl border border-slate-200 p-7 shadow-sm flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between mb-4">
@@ -568,7 +558,6 @@
           </div>
         </article>
 
-        <!-- Valoración 2 -->
         <article class="bg-white rounded-2xl border border-slate-200 p-7 shadow-sm flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between mb-4">
@@ -590,7 +579,6 @@
           </div>
         </article>
 
-        <!-- Valoración 3 -->
         <article class="bg-white rounded-2xl border border-slate-200 p-7 shadow-sm flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between mb-4">
@@ -615,7 +603,7 @@
     </div>
   </section>
 
-  <!-- Formulario Oficial con Directorio Cartográfico Dual (IGN CartoCiudad + OSM) -->
+  <!-- Formulario Oficial con Directorio Cartográfico Dual + Web3Forms -->
   <section id="solicitud" class="py-20 bg-white">
     <div class="max-w-3xl mx-auto px-4 sm:px-6">
       <div class="text-center mb-10">
@@ -691,11 +679,9 @@
             </button>
           </div>
 
-          <!-- Desplegable de sugerencias -->
           <div id="dirDropdown" class="hidden absolute left-0 right-0 z-30 mt-1.5 bg-white rounded-xl border border-slate-200 shadow-2xl max-h-72 overflow-y-auto divide-y divide-slate-100">
           </div>
 
-          <!-- Tarjeta de Dirección Verificada -->
           <div id="verifiedBox" class="hidden mt-3 rounded-xl bg-emerald-50/70 border border-emerald-200 p-4">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
               <span class="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-800">
@@ -716,7 +702,6 @@
             </div>
           </div>
 
-          <!-- Opción alternativa manual -->
           <div class="mt-2">
             <button type="button" onclick="toggleManualLink()" class="text-xs text-slate-500 hover:text-blue-600 underline underline-offset-2 cursor-pointer">
               ¿Finca rústica o vivienda sin número? Pegar enlace de Google Maps
@@ -794,7 +779,7 @@
           </div>
         </div>
 
-        <!-- 5. Aceptaciones Legales (Mandato de Representación incluido en Términos y Condiciones) -->
+        <!-- 5. Aceptaciones Legales -->
         <div class="space-y-3 pt-4 border-t border-slate-200 text-xs text-slate-600 bg-slate-50/70 p-4 rounded-xl border">
           <label class="flex items-start gap-2.5 cursor-pointer">
             <input type="checkbox" id="checkTerms" class="mt-0.5 w-4 h-4 accent-blue-600 rounded shrink-0" />
@@ -818,6 +803,7 @@
         <div class="space-y-3 pt-2">
           <button
             type="button"
+            id="btnPayCard"
             onclick="startCheckout('card')"
             class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm py-4 px-5 rounded-xl transition cursor-pointer flex items-center justify-center gap-2.5 shadow-md shadow-blue-600/20">
             <span id="btnCardText">Obtener mi protección ahora · Tarjeta / Google Pay (59 €)</span>
@@ -826,6 +812,7 @@
 
           <button
             type="button"
+            id="btnPayBizum"
             onclick="startCheckout('bizum')"
             class="w-full bg-slate-900 hover:bg-slate-800 text-white font-semibold text-sm py-4 px-5 rounded-xl transition cursor-pointer flex items-center justify-center gap-2.5">
             <span id="btnBizumText">Obtener mi protección ahora · Bizum (59 €)</span>
@@ -882,7 +869,7 @@
     </div>
   </section>
 
-  <!-- Sección de Contacto Directo -->
+  <!-- Sección de Contacto Directo (Web3Forms + WhatsApp Directo) -->
   <section id="contacto" class="py-20 bg-white border-t border-slate-200">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 grid md:grid-cols-12 gap-10 items-start">
       <div class="md:col-span-5 space-y-5">
@@ -891,29 +878,38 @@
           Contacto y consultas previas
         </h2>
         <p class="text-sm text-slate-600 leading-relaxed">
-          ¿Tienes una finca especial, varias propiedades o dudas sobre la retirada en portales inmobiliarios? Escríbenos y un especialista responderá en menos de 2 horas laborables.
+          ¿Tienes una finca especial, urbanización por lotes o dudas sobre la retirada en portales inmobiliarios? Escríbenos por formulario o WhatsApp directo y te responderemos en menos de 2 horas laborables.
         </p>
 
-        <div class="space-y-3 pt-2 text-sm text-slate-700">
+        <div class="space-y-3.5 pt-2 text-sm text-slate-700">
+          <!-- WhatsApp Directo -->
           <div class="flex items-center gap-3">
-            <span class="w-8 h-8 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center font-bold text-xs">@</span>
+            <span class="w-9 h-9 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-700 flex items-center justify-center font-bold text-xs shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.188-1.359a9.927 9.927 0 004.843 1.258h.004c5.515 0 9.969-4.453 9.969-9.969A9.91 9.91 0 0019.08 4.92 9.903 9.903 0 0012.031 2zm5.812 14.273c-.244.688-1.422 1.316-1.969 1.398-.504.075-1.141.106-1.841-.116-.426-.135-.973-.316-1.672-.618-2.941-1.27-4.863-4.231-5.009-4.426-.147-.195-1.196-1.591-1.196-3.035 0-1.444.756-2.154 1.024-2.447.269-.293.586-.366.781-.366.195 0 .391.002.562.01.18.009.422-.068.66.504.244.586.83 2.026.903 2.173.073.146.122.317.024.512-.098.195-.146.317-.293.488-.146.171-.308.382-.439.512-.146.146-.299.305-.128.598.171.293.759 1.252 1.63 2.028 1.12.999 2.064 1.309 2.357 1.455.293.146.464.122.635-.073.171-.195.732-.854.928-1.147.195-.293.391-.244.659-.146.269.098 1.709.806 2.002.952.293.146.488.22.562.342.073.122.073.708-.171 1.396z"/>
+              </svg>
+            </span>
+            <div>
+              <span class="block text-xs text-slate-400">WhatsApp Directo</span>
+              <a id="contactWhatsappLink" href="https://wa.me/34627980195" target="_blank" rel="noopener noreferrer" class="font-semibold text-slate-900 hover:text-emerald-700 transition">
+                +34 627 980 195
+              </a>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <span class="w-9 h-9 rounded-xl bg-slate-100 text-slate-700 flex items-center justify-center font-bold text-xs shrink-0">@</span>
             <div>
               <span class="block text-xs text-slate-400">Correo electrónico</span>
               <a href="mailto:contacto@escudoresidencial.es" class="font-semibold text-slate-900 hover:text-blue-600">contacto@escudoresidencial.es</a>
             </div>
           </div>
+
           <div class="flex items-center gap-3">
-            <span class="w-8 h-8 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center font-bold text-xs">CET</span>
+            <span class="w-9 h-9 rounded-xl bg-slate-100 text-slate-700 flex items-center justify-center font-bold text-xs shrink-0">CET</span>
             <div>
               <span class="block text-xs text-slate-400">Horario de atención</span>
               <span class="font-semibold text-slate-900">Lunes a Viernes · 09:00 a 19:00 CET</span>
-            </div>
-          </div>
-          <div class="flex items-center gap-3">
-            <span class="w-8 h-8 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center font-bold text-xs">ES</span>
-            <div>
-              <span class="block text-xs text-slate-400">Ámbito de actuación</span>
-              <span class="font-semibold text-slate-900">Todo el territorio nacional (España)</span>
             </div>
           </div>
         </div>
@@ -924,27 +920,28 @@
           <div class="grid sm:grid-cols-2 gap-4">
             <div>
               <label for="contactName" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">Nombre *</label>
-              <input type="text" id="contactName" required placeholder="Tu nombre" class="w-full rounded-xl bg-white border border-slate-300 focus:border-blue-600 focus:outline-none text-sm px-3.5 py-2.5" />
+              <input type="text" id="contactName" name="name" required placeholder="Tu nombre" class="w-full rounded-xl bg-white border border-slate-300 focus:border-blue-600 focus:outline-none text-sm px-3.5 py-2.5" />
             </div>
             <div>
               <label for="contactEmail" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">Email *</label>
-              <input type="email" id="contactEmail" required placeholder="tu@correo.com" class="w-full rounded-xl bg-white border border-slate-300 focus:border-blue-600 focus:outline-none text-sm px-3.5 py-2.5" />
+              <input type="email" id="contactEmail" name="email" required placeholder="tu@correo.com" class="w-full rounded-xl bg-white border border-slate-300 focus:border-blue-600 focus:outline-none text-sm px-3.5 py-2.5" />
             </div>
           </div>
           <div>
             <label for="contactMsg" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">Consulta *</label>
-            <textarea id="contactMsg" rows="3" required placeholder="Indícanos brevemente tu consulta o tipo de inmueble..." class="w-full rounded-xl bg-white border border-slate-300 focus:border-blue-600 focus:outline-none text-sm px-3.5 py-2.5"></textarea>
+            <textarea id="contactMsg" name="message" rows="3" required placeholder="Indícanos brevemente tu consulta, número de viviendas o tipo de inmueble..." class="w-full rounded-xl bg-white border border-slate-300 focus:border-blue-600 focus:outline-none text-sm px-3.5 py-2.5"></textarea>
           </div>
           <label class="flex items-start gap-2 text-xs text-slate-600 cursor-pointer">
             <input type="checkbox" required class="mt-0.5 accent-blue-600 rounded" />
             <span>Acepto la <button type="button" onclick="openLegalModal('privacidad')" class="text-blue-600 underline">Política de Privacidad</button> para la atención de esta consulta.</span>
           </label>
-          <button type="submit" class="bg-slate-900 hover:bg-slate-800 text-white font-semibold text-sm px-6 py-3 rounded-xl transition cursor-pointer">
+          <button type="submit" id="contactSubmitBtn" class="bg-slate-900 hover:bg-slate-800 text-white font-semibold text-sm px-6 py-3 rounded-xl transition cursor-pointer">
             Enviar consulta
           </button>
           <div id="contactSuccess" class="hidden text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-xl px-4 py-3">
-            Consulta recibida correctamente. Un especialista te responderá en breve a tu correo electrónico.
+            Consulta enviada correctamente. Te responderemos en breve a tu correo electrónico.
           </div>
+          <div id="contactError" class="hidden text-xs font-semibold text-rose-700 bg-rose-50 border border-rose-200 rounded-xl px-4 py-3"></div>
         </form>
       </div>
     </div>
@@ -983,7 +980,7 @@
 
       <h3 class="text-xl font-extrabold text-slate-900 mb-2">Todo listo para activar tu protección</h3>
       <p class="text-sm text-slate-600 mb-5">
-        Hemos asociado tu dirección verificada a este expediente. Pulsa continuar para finalizar el pago seguro en Stripe.
+        Hemos recibido los datos de tu expediente. Pulsa continuar para finalizar el pago seguro en Stripe.
       </p>
 
       <div id="modalDetails" class="bg-slate-50 rounded-xl border border-slate-200 p-4 text-xs text-slate-700 space-y-1.5 mb-6"></div>
@@ -1028,52 +1025,42 @@
     </div>
   </div>
 
-  <!-- Chatbot Asistente Virtual Flotante (Esquina inferior derecha) -->
-  <div class="fixed bottom-4 right-4 z-40">
-    <div id="chatWindow" class="hidden mb-3 w-[340px] sm:w-[370px] bg-white rounded-2xl border border-slate-200 shadow-2xl overflow-hidden flex flex-col">
-      <div class="bg-slate-900 text-white px-4 py-3.5 flex items-center justify-between">
-        <div class="flex items-center gap-2.5">
-          <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
-          <div>
-            <p class="font-display font-bold text-sm leading-none">Asistente Escudo Residencial</p>
-            <p class="text-[11px] text-slate-400 mt-0.5">Consultas sobre privacidad y plazos</p>
-          </div>
-        </div>
-        <button type="button" onclick="toggleChat()" class="text-slate-400 hover:text-white text-sm font-bold px-2 py-1 cursor-pointer">✕</button>
-      </div>
+  <!-- Botón Flotante de Consulta Directa por WhatsApp (Esquina inferior derecha) -->
+  <a
+    id="floatingWhatsappBtn"
+    href="https://wa.me/34627980195?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20sobre%20la%20protecci%C3%B3n%20cartogr%C3%A1fica%20de%20mi%20vivienda."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Consulta directa por WhatsApp"
+    class="fixed bottom-4 right-4 z-40 flex items-center gap-2.5 bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold px-4 py-3.5 rounded-full shadow-xl border border-slate-700 transition group">
+    <span class="w-6 h-6 rounded-full bg-[#25D366] text-slate-950 flex items-center justify-center shrink-0">
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.188-1.359a9.927 9.927 0 004.843 1.258h.004c5.515 0 9.969-4.453 9.969-9.969A9.91 9.91 0 0019.08 4.92 9.903 9.903 0 0012.031 2zm5.812 14.273c-.244.688-1.422 1.316-1.969 1.398-.504.075-1.141.106-1.841-.116-.426-.135-.973-.316-1.672-.618-2.941-1.27-4.863-4.231-5.009-4.426-.147-.195-1.196-1.591-1.196-3.035 0-1.444.756-2.154 1.024-2.447.269-.293.586-.366.781-.366.195 0 .391.002.562.01.18.009.422-.068.66.504.244.586.83 2.026.903 2.173.073.146.122.317.024.512-.098.195-.146.317-.293.488-.146.171-.308.382-.439.512-.146.146-.299.305-.128.598.171.293.759 1.252 1.63 2.028 1.12.999 2.064 1.309 2.357 1.455.293.146.464.122.635-.073.171-.195.732-.854.928-1.147.195-.293.391-.244.659-.146.269.098 1.709.806 2.002.952.293.146.488.22.562.342.073.122.073.708-.171 1.396z"/>
+      </svg>
+    </span>
+    <span>Consulta por WhatsApp</span>
+  </a>
 
-      <div id="chatMessages" class="p-4 h-72 overflow-y-auto space-y-3 bg-slate-50 text-xs">
-        <div class="bg-white border border-slate-200 rounded-2xl rounded-tl-sm p-3 text-slate-700 shadow-sm">
-          Hola. Soy el asistente de <strong>Escudo Residencial</strong>. Puedo resolver tus dudas sobre el difuminado en Google Street View, Apple Maps, plazos o el Protocolo Cero Rastro. ¿En qué te ayudo?
-        </div>
-      </div>
-
-      <div class="px-3 py-2 bg-white border-t border-slate-100 flex flex-wrap gap-1.5">
-        <button type="button" onclick="askQuickQuestion('¿Es irreversible el difuminado?')" class="text-[11px] bg-slate-100 hover:bg-blue-50 hover:text-blue-700 text-slate-700 px-2.5 py-1 rounded-full transition cursor-pointer">¿Es irreversible?</button>
-        <button type="button" onclick="askQuickQuestion('¿Cuánto tarda en aplicarse?')" class="text-[11px] bg-slate-100 hover:bg-blue-50 hover:text-blue-700 text-slate-700 px-2.5 py-1 rounded-full transition cursor-pointer">¿Cuánto tarda?</button>
-        <button type="button" onclick="askQuickQuestion('¿Qué incluye el precio de 59 €?')" class="text-[11px] bg-slate-100 hover:bg-blue-50 hover:text-blue-700 text-slate-700 px-2.5 py-1 rounded-full transition cursor-pointer">¿Qué incluye 59 €?</button>
-      </div>
-
-      <form onsubmit="handleChatSubmit(event)" class="p-2.5 bg-white border-t border-slate-200 flex gap-2">
-        <input type="text" id="chatInput" placeholder="Escribe tu duda aquí..." class="flex-1 text-xs px-3 py-2 rounded-xl border border-slate-300 focus:border-blue-600 focus:outline-none" />
-        <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold px-3.5 py-2 rounded-xl cursor-pointer">Enviar</button>
-      </form>
-    </div>
-
-    <button
-      type="button"
-      onclick="toggleChat()"
-      class="ml-auto flex items-center gap-2.5 bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold px-4 py-3.5 rounded-full shadow-xl border border-slate-700 transition cursor-pointer">
-      <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-      <span>¿Dudas? Asistente en línea</span>
-    </button>
-  </div>
-
-  <!-- Scripts: Comparador + Directorio Oficial + Pasarela + Textos Legales + Chatbot -->
+  <!-- Scripts: Configuración Central + Comparador + Directorio Oficial + Web3Forms + Stripe -->
   <script>
+    // =========================================================================
+    // CONFIGURACIÓN PRINCIPAL
+    // =========================================================================
+    const WEB3FORMS_ACCESS_KEY = "f43d5fe0-e9c5-4971-8823-25a51c57b62c";
+    const WHATSAPP_NUMBER = "34627980195";
     const STRIPE_URL_59 = "https://buy.stripe.com/eVq7sKgVz1dn7QqgSV1ZS00";
     const STRIPE_URL_199 = "https://buy.stripe.com/eVq7sKgVz1dn7QqgSV1ZS00";
-    const WEBHOOK_URL = "";
+    // =========================================================================
+
+    // Sincronizar enlaces de WhatsApp desde la constante única
+    (function initWhatsAppLinks() {
+      const msg = encodeURIComponent("Hola, quisiera hacer una consulta sobre la protección cartográfica de mi vivienda.");
+      const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`;
+      const floatBtn = document.getElementById('floatingWhatsappBtn');
+      const contactLink = document.getElementById('contactWhatsappLink');
+      if (floatBtn) floatBtn.href = waUrl;
+      if (contactLink) contactLink.href = waUrl;
+    })();
 
     // 1. Comparador Antes / Después
     const slider = document.getElementById('sliderInput');
@@ -1323,7 +1310,7 @@
       }
     });
 
-    // 5. Validación y apertura de modal de pago (2 casillas obligatorias)
+    // 5. Envío a Web3Forms + Modal de Pago Stripe
     function showValidationError(msg) {
       const el = document.getElementById('validationError');
       el.textContent = msg;
@@ -1331,7 +1318,7 @@
       el.scrollIntoView({ behavior: 'smooth', block: 'center' });
     }
 
-    function startCheckout(method) {
+    async function startCheckout(method) {
       const errBox = document.getElementById('validationError');
       errBox.classList.add('hidden');
 
@@ -1357,25 +1344,44 @@
       const scopes = Array.from(document.querySelectorAll('input[name="scope"]:checked')).map(c => c.value);
       const refCode = `ER-26-${Math.floor(1000 + Math.random() * 9000)}`;
       const finalAddress = selectedAddressObj ? selectedAddressObj.fullAddress : manualLink;
+      const gpsCoords = (selectedAddressObj && selectedAddressObj.lat) ? `${selectedAddressObj.lat}, ${selectedAddressObj.lng}` : 'No disponible';
 
-      if (WEBHOOK_URL) {
+      const btnCard = document.getElementById('btnPayCard');
+      const btnBizum = document.getElementById('btnPayBizum');
+      btnCard.disabled = true;
+      btnBizum.disabled = true;
+
+      // Enviar registro del expediente a tu email vía Web3Forms
+      if (WEB3FORMS_ACCESS_KEY) {
         try {
-          fetch(WEBHOOK_URL, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
+          await fetch("https://api.web3forms.com/submit", {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "Accept": "application/json"
+            },
             body: JSON.stringify({
+              access_key: WEB3FORMS_ACCESS_KEY,
+              subject: `Nuevo Expediente ${refCode} — ${planInput.value}`,
+              from_name: "Escudo Residencial · Admisión",
               expediente: refCode,
-              plan: planInput.value,
-              metodo: method,
-              nombre: name,
+              plan_contratado: planInput.value,
+              metodo_pago_elegido: method === 'bizum' ? 'Bizum' : 'Tarjeta / Google Pay / Apple Pay',
+              titular: name,
               email: email,
               telefono: phone,
-              direccion: finalAddress,
-              alcance: scopes.join(', ')
+              direccion_verificada: finalAddress,
+              coordenadas_gps: gpsCoords,
+              elementos_a_ocultar: scopes.join(', ')
             })
           });
-        } catch (e) {}
+        } catch (err) {
+          console.error("Error enviando expediente a Web3Forms:", err);
+        }
       }
+
+      btnCard.disabled = false;
+      btnBizum.disabled = false;
 
       const baseUrl = price === 199 ? STRIPE_URL_199 : STRIPE_URL_59;
       const checkoutUrl = `${baseUrl}?prefilled_email=${encodeURIComponent(email)}&client_reference_id=${encodeURIComponent(refCode)}`;
@@ -1395,11 +1401,53 @@
       document.getElementById('checkoutModal').classList.add('hidden');
     }
 
-    // 6. Formulario de Contacto
-    function handleContactSubmit(e) {
+    // 6. Formulario de Contacto conectado a Web3Forms
+    async function handleContactSubmit(e) {
       e.preventDefault();
-      document.getElementById('contactSuccess').classList.remove('hidden');
-      e.target.reset();
+      const form = e.target;
+      const submitBtn = document.getElementById('contactSubmitBtn');
+      const successBox = document.getElementById('contactSuccess');
+      const errorBox = document.getElementById('contactError');
+
+      successBox.classList.add('hidden');
+      errorBox.classList.add('hidden');
+
+      const originalBtnText = submitBtn.textContent;
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Enviando...";
+
+      try {
+        const response = await fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Accept": "application/json"
+          },
+          body: JSON.stringify({
+            access_key: WEB3FORMS_ACCESS_KEY,
+            subject: "Nueva consulta web — Escudo Residencial",
+            from_name: "Escudo Residencial · Contacto",
+            nombre: document.getElementById('contactName').value.trim(),
+            email: document.getElementById('contactEmail').value.trim(),
+            consulta: document.getElementById('contactMsg').value.trim()
+          })
+        });
+
+        const result = await response.json();
+        if (result.success) {
+          successBox.classList.remove('hidden');
+          form.reset();
+        } else {
+          errorBox.textContent = "No se pudo enviar la consulta en este momento. Escríbenos directamente por WhatsApp.";
+          errorBox.classList.remove('hidden');
+        }
+      } catch (err) {
+        errorBox.textContent = "Error de conexión al enviar el mensaje. Escríbenos directamente por WhatsApp.";
+        errorBox.classList.remove('hidden');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalBtnText;
+      }
     }
 
     // 7. Textos Legales Completos (Mandato de Representación integrado en Términos y Condiciones)
@@ -1464,61 +1512,6 @@
     function acceptCookies() {
       localStorage.setItem('er_cookie_ok', '1');
       document.getElementById('cookieBanner').classList.add('hidden');
-    }
-
-    // 9. Chatbot Asistente Virtual
-    function toggleChat() {
-      document.getElementById('chatWindow').classList.toggle('hidden');
-    }
-
-    function askQuickQuestion(text) {
-      appendChatMessage(text, 'user');
-      respondBot(text);
-    }
-
-    function handleChatSubmit(e) {
-      e.preventDefault();
-      const input = document.getElementById('chatInput');
-      const text = input.value.trim();
-      if (!text) return;
-      appendChatMessage(text, 'user');
-      input.value = '';
-      respondBot(text);
-    }
-
-    function appendChatMessage(text, sender) {
-      const box = document.getElementById('chatMessages');
-      const div = document.createElement('div');
-      if (sender === 'user') {
-        div.className = 'ml-auto max-w-[82%] bg-blue-600 text-white rounded-2xl rounded-tr-sm p-3 shadow-sm';
-        div.textContent = text;
-      } else {
-        div.className = 'max-w-[88%] bg-white border border-slate-200 text-slate-700 rounded-2xl rounded-tl-sm p-3 shadow-sm leading-relaxed';
-        div.innerHTML = text;
-      }
-      box.appendChild(div);
-      box.scrollTop = box.scrollHeight;
-    }
-
-    function respondBot(rawText) {
-      const q = rawText.toLowerCase();
-      let reply = "";
-
-      if (q.includes('irreversible') || q.includes('quitar') || q.includes('deshacer')) {
-        reply = "Sí, <strong>es permanente e irreversible</strong>. Una vez Google aplica el desenfoque sobre una fachada, no puede revertirse en el futuro. Por eso pedimos tu confirmación expresa en el formulario.";
-      } else if (q.includes('tarda') || q.includes('plazo') || q.includes('tiempo') || q.includes('72')) {
-        reply = "Nosotros tramitamos todas las solicitudes en menos de <strong>72 horas laborables</strong>. Google suele aplicar el cambio entre 24 horas y 7 días; Apple Maps y Bing pueden tardar algo más, pero te enviamos los justificantes de cada plataforma.";
-      } else if (q.includes('59') || q.includes('incluye') || q.includes('precio') || q.includes('tarifa')) {
-        reply = "El plan <strong>Blindaje Visual de Mapas (59 € pago único)</strong> incluye: difuminado permanente en Google Street View, solicitud en Apple Maps y Bing, Informe Certificado PDF Antes/Después y borrado de datos en 30 días. Si necesitas retirar fotos de portales inmobiliarios, el plan integral cuesta <strong>199 €</strong>.";
-      } else if (q.includes('bizum') || q.includes('pagar') || q.includes('pago')) {
-        reply = "Aceptamos <strong>Tarjeta, Google Pay, Apple Pay y Bizum</strong> mediante pasarela cifrada Stripe. Solo tienes que verificar tu dirección en el formulario y elegir tu método de pago.";
-      } else if (q.includes('rastro') || q.includes('datos') || q.includes('privacidad') || q.includes('rgpd')) {
-        reply = "Bajo nuestro <strong>Protocolo Cero Rastro</strong>, 30 días después de entregarte tu Informe PDF eliminamos de forma irreversible las capturas y coordenadas de tu vivienda de nuestros sistemas.";
-      } else {
-        reply = "Puedo ayudarte a iniciar tu expediente o resolver dudas sobre plazos, tarifas (59 € / 199 €) y cobertura. Si lo prefieres, pulsa <a href='#solicitud' onclick='toggleChat()' class='text-blue-600 font-semibold underline'>Obtener mi protección ahora</a> o escríbenos en la sección de Contacto.";
-      }
-
-      setTimeout(() => appendChatMessage(reply, 'bot'), 260);
     }
   </script>
 </body>
